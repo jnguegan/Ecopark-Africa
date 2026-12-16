@@ -26,16 +26,16 @@ LOCALE = {"en": "en_GB", "fr": "fr_FR", "es": "es_ES"}
 
 # page key -> url slug (same slugs in every language)
 SLUGS = {
-    "home": "", "about": "about", "forest-retreat": "forest-retreat", "experiences": "experiences",
+    "home": "", "about": "about", "wellness": "wellness-retreat", "stay": "stay", "experiences": "experiences",
     "medicinal-plants": "medicinal-plants", "conservation": "conservation",
     "research-education": "research-education", "central-africa": "discover-central-africa",
     "gallery": "gallery", "foundation": "our-foundation", "partnerships": "partnerships",
     "contact": "contact", "journal": "development-journal", "register-interest": "register-interest",
     "legal": "legal-notice", "privacy": "privacy", "thank-you": "thank-you",
 }
-MENU = ["home", "about", "forest-retreat", "experiences", "medicinal-plants", "conservation",
+MENU = ["home", "about", "wellness", "stay", "experiences", "medicinal-plants", "conservation",
         "research-education", "central-africa", "gallery", "foundation", "partnerships", "journal", "contact"]
-QUICK = ["forest-retreat", "experiences", "conservation", "foundation"]
+QUICK = ["wellness", "stay", "experiences", "foundation"]
 NOINDEX = {"thank-you"}
 
 # social links: fill in when accounts exist, e.g. ("Instagram", "IG", "https://instagram.com/...")
@@ -342,7 +342,12 @@ def r_legal(lang, s, ui, ctx):
     return f'<section class="sec"><div class="wrap"><div class="legal">{"".join(out)}</div></div></section>'
 
 
-RENDER = {"hero": r_hero, "phero": r_phero, "split": r_split, "cards": r_cards, "checks": r_checks,
+def r_timeline(lang, s, ui, ctx):
+    rows = "".join(f'<li class="rv"><span class="tl-time">{E(t)}</span><div><h3>{E(h)}</h3><p>{rich(lang, p)}</p></div></li>' for t, h, p in s["items"])
+    return f'<section class="{sec_class(s)}"><div class="wrap">{head(s)}<ol class="timeline">{rows}</ol></div></section>'
+
+
+RENDER = {"timeline": r_timeline, "hero": r_hero, "phero": r_phero, "split": r_split, "cards": r_cards, "checks": r_checks,
           "tiles": r_tiles, "statement": r_statement, "notice": r_notice, "band": r_band, "fband": r_fband,
           "map": r_map, "catalogue": r_catalogue, "journal": r_journal, "gallery": r_gallery,
           "form": r_form, "legal": r_legal}
@@ -378,7 +383,7 @@ def header(lang, key, ui):
 
 
 def footer(lang, key, ui):
-    col1 = ["about", "forest-retreat", "experiences", "medicinal-plants", "conservation", "research-education"]
+    col1 = ["about", "wellness", "stay", "experiences", "medicinal-plants", "conservation", "research-education"]
     col2 = ["central-africa", "gallery", "journal", "foundation", "partnerships", "contact"]
     li = lambda ks: "".join(f'<li><a href="{url(lang, k)}">{E(ui["nav"][k])}</a></li>' for k in ks)
     social = ""
@@ -535,7 +540,7 @@ def main():
     write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
           'xmlns:xhtml="http://www.w3.org/1999/xhtml">' + "".join(urls) + "</urlset>\n")
     write("/robots.txt", f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n")
-    write("/_redirects", "/fr/*  /fr/404.html  404\n/es/*  /es/404.html  404\n")
+    write("/_redirects", "/forest-retreat/*  /stay/  301\n/fr/forest-retreat/*  /fr/stay/  301\n/es/forest-retreat/*  /es/stay/  301\n/fr/*  /fr/404.html  404\n/es/*  /es/404.html  404\n")
     print(f"built {len(sitemap)} indexable pages in {len(LANGS)} languages")
 
 

@@ -1,2 +1,5 @@
+/forest-retreat/*  /stay/  301
+/fr/forest-retreat/*  /fr/stay/  301
+/es/forest-retreat/*  /es/stay/  301
 /fr/*  /fr/404.html  404
 /es/*  /es/404.html  404
