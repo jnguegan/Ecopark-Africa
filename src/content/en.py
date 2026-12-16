@@ -14,7 +14,7 @@ UI = {
     "all": "All",
     "concept": "Concept · proposed",
     "journal_all": "Read the full journal",
-    "slogan": "In the Green Heart of Central Africa.",
+    "slogan": "Where nature meets adventure in the green heart of Central Africa.",
     "motto": "Discover. Experience. Understand. Preserve.",
     "status_h": "Project status",
     "status_p": "EcoPark Africa is in its development phase. Register your interest to be among the first to hear when the forest retreat and experiences open.",
@@ -115,11 +115,11 @@ PAGES = {}
 # ------------------------------------------------------------------ HOME
 PAGES["home"] = {
     "title": "EcoPark Africa | Rainforest ecotourism in southern Cameroon",
-    "desc": "EcoPark Africa, an initiative of the Tsolepou Foundation: sustainable rainforest accommodation, medicinal plant discovery, wildlife conservation and research in the equatorial rainforest of southern Cameroon.",
+    "desc": "EcoPark Africa: where nature meets adventure in the green heart of Central Africa. An initiative of the Tsolepou Foundation: sustainable rainforest accommodation, medicinal plant discovery, wildlife conservation and research in the equatorial rainforest of southern Cameroon.",
     "sections": [
         {"t": "hero", "img": "hero-home", "alt": "Equatorial rainforest in morning mist with an elevated wooden cabin",
          "eyebrow": "Tsolepou Foundation · Southern Cameroon",
-         "h1": "EcoPark Africa", "slogan": "In the Green Heart of Central Africa.",
+         "h1": "EcoPark Africa", "slogan": "Where Nature Meets Adventure.",
          "tag": "Discover the wonders of the equatorial rainforest.",
          "ctas": [("Discover EcoPark Africa", "@about"), ("Explore Our Experiences", "@experiences")],
          "meta": "<b>Southern Cameroon</b>Gulf of Guinea · Central Africa"},

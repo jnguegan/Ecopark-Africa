@@ -13,7 +13,7 @@ UI = {
     "all": "Tout",
     "concept": "Concept · projet",
     "journal_all": "Lire tout le journal",
-    "slogan": "Au cœur vert de l’Afrique centrale.",
+    "slogan": "Là où la nature rencontre l’aventure, au cœur vert de l’Afrique centrale.",
     "motto": "Découvrir. Vivre. Comprendre. Préserver.",
     "status_h": "État du projet",
     "status_p": "EcoPark Africa est en phase de développement. Manifestez votre intérêt pour être parmi les premiers informés de l’ouverture du refuge forestier et des activités.",
@@ -113,11 +113,11 @@ PAGES = {}
 
 PAGES["home"] = {
     "title": "EcoPark Africa | Écotourisme en forêt tropicale au sud du Cameroun",
-    "desc": "EcoPark Africa, une initiative de la Fondation Tsolepou : hébergement durable en forêt, découverte des plantes médicinales, conservation de la faune et recherche dans la forêt équatoriale du sud du Cameroun.",
+    "desc": "EcoPark Africa : là où la nature rencontre l’aventure, au cœur vert de l’Afrique centrale. Une initiative de la Fondation Tsolepou : hébergement durable en forêt, découverte des plantes médicinales, conservation de la faune et recherche dans la forêt équatoriale du sud du Cameroun.",
     "sections": [
         {"t": "hero", "img": "hero-home", "alt": "Forêt équatoriale dans la brume du matin avec une cabane en bois surélevée",
          "eyebrow": "Fondation Tsolepou · Sud du Cameroun",
-         "h1": "EcoPark Africa", "slogan": "Au cœur vert de l’Afrique centrale.",
+         "h1": "EcoPark Africa", "slogan": "Là où la nature rencontre l’aventure.",
          "tag": "Découvrez les merveilles de la forêt équatoriale.",
          "ctas": [("Découvrir EcoPark Africa", "@about"), ("Explorer nos expériences", "@experiences")],
          "meta": "<b>Sud du Cameroun</b>Golfe de Guinée · Afrique centrale"},

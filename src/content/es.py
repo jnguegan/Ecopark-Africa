@@ -13,7 +13,7 @@ UI = {
     "all": "Todo",
     "concept": "Concepto · proyecto",
     "journal_all": "Leer todo el diario",
-    "slogan": "En el corazón verde de África Central.",
+    "slogan": "Donde la naturaleza se encuentra con la aventura, en el corazón verde de África Central.",
     "motto": "Descubrir. Vivir. Comprender. Preservar.",
     "status_h": "Estado del proyecto",
     "status_p": "EcoPark Africa está en fase de desarrollo. Registre su interés para ser de los primeros en saber cuándo abren el refugio forestal y las experiencias.",
@@ -113,11 +113,11 @@ PAGES = {}
 
 PAGES["home"] = {
     "title": "EcoPark Africa | Ecoturismo en la selva del sur de Camerún",
-    "desc": "EcoPark Africa, una iniciativa de la Fundación Tsolepou: alojamiento sostenible en la selva, descubrimiento de plantas medicinales, conservación de la fauna e investigación en la selva ecuatorial del sur de Camerún.",
+    "desc": "EcoPark Africa: donde la naturaleza se encuentra con la aventura, en el corazón verde de África Central. Una iniciativa de la Fundación Tsolepou: alojamiento sostenible en la selva, descubrimiento de plantas medicinales, conservación de la fauna e investigación en la selva ecuatorial del sur de Camerún.",
     "sections": [
         {"t": "hero", "img": "hero-home", "alt": "Selva ecuatorial entre la niebla de la mañana con una cabaña de madera elevada",
          "eyebrow": "Fundación Tsolepou · Sur de Camerún",
-         "h1": "EcoPark Africa", "slogan": "En el corazón verde de África Central.",
+         "h1": "EcoPark Africa", "slogan": "Donde la naturaleza se encuentra con la aventura.",
          "tag": "Descubra las maravillas de la selva ecuatorial.",
          "ctas": [("Descubrir EcoPark Africa", "@about"), ("Explorar nuestras experiencias", "@experiences")],
          "meta": "<b>Sur de Camerún</b>Golfo de Guinea · África Central"},
