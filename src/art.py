@@ -152,7 +152,16 @@ def line_emblem(color=GOLD, size=None, cls="emblem"):
 
 
 def favicon_svg():
-    return logo_emblem_svg()
+    """Simplified emblem for browser tabs: solid Africa, gold ring and site dot (sharp at 16px)."""
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), "africa.json")))
+    A, (sx, sy) = d["d"], d["site"]
+    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">'
+            '<circle cx="200" cy="200" r="200" fill="#103B28"/>'
+            f'<circle cx="200" cy="200" r="182" fill="none" stroke="{GOLD}" stroke-width="16"/>'
+            '<g transform="translate(64,62) scale(0.68)">'
+            f'<path d="{A}" fill="#9CC5A1" stroke="#9CC5A1" stroke-width="10" stroke-linejoin="round"/>'
+            f'<circle cx="{sx:.1f}" cy="{sy:.1f}" r="26" fill="{GOLD}" stroke="#103B28" stroke-width="8"/></g></svg>')
 
 
 ICONS = {

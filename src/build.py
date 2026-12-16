@@ -441,8 +441,8 @@ def page(lang, key, pg, ui, body_override=None):
 <meta property="og:url" content="{canon}"><meta property="og:locale" content="{LOCALE[lang]}"><meta property="og:image" content="{og_img}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#103B28">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="icon" href="/assets/favicon.png" type="image/png">
-<link rel="apple-touch-icon" href="/assets/favicon.png">
+<link rel="icon" href="/assets/favicon.svg?v={ctx_version()}" type="image/svg+xml"><link rel="icon" href="/assets/favicon.png?v={ctx_version()}" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v={ctx_version()}">
 <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/manrope-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v={ctx_version()}">
@@ -468,7 +468,7 @@ def ctx_version():
     global _V
     if _V is None:
         h = hashlib.md5()
-        for f in ("site.css", "site.js"):
+        for f in ("site.css", "site.js", "art.py"):
             h.update(open(os.path.join(SRC, f), "rb").read())
         _V = h.hexdigest()[:8]
     return _V
@@ -505,6 +505,9 @@ def main():
         import cairosvg
         cairosvg.svg2png(bytestring=art.favicon_svg().encode(), write_to=os.path.join(OUT, "assets", "favicon.png"), output_width=256)
         cairosvg.svg2png(bytestring=art.logo_emblem_svg().encode(), write_to=os.path.join(OUT, "assets", "logo-emblem.png"), output_width=1024)
+        cairosvg.svg2png(bytestring=art.logo_emblem_svg().encode(), write_to=os.path.join(OUT, "assets", "apple-touch-icon.png"), output_width=180)
+        from PIL import Image
+        Image.open(os.path.join(OUT, "assets", "favicon.png")).save(os.path.join(OUT, "favicon.ico"), sizes=[(16, 16), (32, 32), (48, 48)])
         if not os.path.exists(os.path.join(OUT, "assets", "og-image.png")):
             cairosvg.svg2png(bytestring=art.forest_svg().encode(), write_to=os.path.join(OUT, "assets", "og-image.png"), output_width=1200, output_height=630)
     except ImportError:
