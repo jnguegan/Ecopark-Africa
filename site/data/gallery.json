@@ -68,9 +68,9 @@
   "src": "/assets/gallery/forest-tubers.jpg",
   "category": "plants",
   "caption": {
-   "en": "Tubers from the forest, awaiting identification",
-   "fr": "Tubercules de la forêt, en attente d’identification",
-   "es": "Tubérculos del bosque, pendientes de identificación"
+   "en": "Macabo (cocoyam), a staple tuber of Cameroonian cooking",
+   "fr": "Macabo, un tubercule incontournable de la cuisine camerounaise",
+   "es": "Macabo (malanga), un tubérculo básico de la cocina camerunesa"
   }
  },
  {
@@ -86,9 +86,9 @@
   "src": "/assets/gallery/elevated-frame.jpg",
   "category": "development",
   "caption": {
-   "en": "Raising the timber frame of an elevated building on stilts",
-   "fr": "Montage de la charpente d’un bâtiment surélevé sur pilotis",
-   "es": "Montaje de la estructura de madera de un edificio elevado sobre pilotes"
+   "en": "Raising the timber frame of the park’s main cabin",
+   "fr": "Montage de la charpente de la cabane principale du parc",
+   "es": "Montaje de la estructura de madera de la cabaña principal del parque"
   }
  },
  {
@@ -96,9 +96,9 @@
   "poster": "/assets/gallery/building-the-frame-poster.jpg",
   "category": "development",
   "caption": {
-   "en": "The team at work on the timber frame",
-   "fr": "L’équipe au travail sur la charpente",
-   "es": "El equipo trabajando en la estructura de madera"
+   "en": "The team at work on the main cabin",
+   "fr": "L’équipe au travail sur la cabane principale",
+   "es": "El equipo trabajando en la cabaña principal"
   }
  },
  {
