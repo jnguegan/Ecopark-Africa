@@ -96,7 +96,7 @@
   $$("[data-journal]").forEach(function (box) {
     var limit = +box.getAttribute("data-limit") || 0;
     getJSON("/data/journal.json", function (items) {
-      items = (items || []).slice().sort(function (a, b) { return a.date < b.date ? 1 : -1; });
+      items = (items || []).slice().sort(function (a, b) { return a.date < b.date ? 1 : (a.date > b.date ? -1 : 0); });
       if (limit) items = items.slice(0, limit);
       if (!items.length) { box.innerHTML = '<p class="lead">' + esc(T.j_empty) + "</p>"; return; }
       var fmt = new Intl.DateTimeFormat(EP.lang, { day: "numeric", month: "long", year: "numeric" });
@@ -117,7 +117,7 @@
       cats.hidden = true; tabs.hidden = false; grid.hidden = false;
       function render(c) {
         grid.innerHTML = items.filter(function (it) { return !c || it.category === c; }).map(function (it) {
-          var m = it.video ? '<div class="media"><video src="' + esc(it.video) + '" controls preload="metadata"></video></div>' : media(it.src, tx(it.caption));
+          var m = it.video ? '<div class="media"><video src="' + esc(it.video) + '"' + (it.poster ? ' poster="' + esc(it.poster) + '"' : '') + ' controls muted playsinline preload="none"></video></div>' : media(it.src, tx(it.caption));
           if (it.concept) m = m.replace('<div class="media">', '<div class="media"><span class="badge">' + esc(T.concept) + "</span>");
           return "<figure>" + m + (it.caption ? "<figcaption>" + esc(tx(it.caption)) + "</figcaption>" : "") + "</figure>";
         }).join("");

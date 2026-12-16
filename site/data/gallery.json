@@ -1,1 +1,140 @@
-[]
+[
+ {
+  "video": "/assets/gallery/forest-walk.mp4",
+  "poster": "/assets/gallery/forest-walk-poster.jpg",
+  "category": "rainforest",
+  "caption": {
+   "en": "Walking through the forest at the project site",
+   "fr": "Marche en forêt sur le site du projet",
+   "es": "Caminando por el bosque en el terreno del proyecto"
+  }
+ },
+ {
+  "src": "/assets/gallery/giant-tree-buttress.jpg",
+  "category": "trees",
+  "caption": {
+   "en": "The buttress roots of a giant rainforest tree",
+   "fr": "Les contreforts d’un arbre géant de la forêt",
+   "es": "Las raíces tabulares de un árbol gigante de la selva"
+  }
+ },
+ {
+  "video": "/assets/gallery/giant-tree.mp4",
+  "poster": "/assets/gallery/giant-tree-poster.jpg",
+  "category": "trees",
+  "caption": {
+   "en": "One of the giant trees on the site",
+   "fr": "L’un des arbres géants du site",
+   "es": "Uno de los árboles gigantes del terreno"
+  }
+ },
+ {
+  "src": "/assets/gallery/termite-nest-tiers.jpg",
+  "category": "wildlife",
+  "caption": {
+   "en": "A tree termite nest built in tiers on a trunk",
+   "fr": "Un nid de termites arboricoles construit en étages sur un tronc",
+   "es": "Un nido de termitas arborícolas construido en pisos sobre un tronco"
+  }
+ },
+ {
+  "src": "/assets/gallery/termite-nest-trunk.jpg",
+  "category": "wildlife",
+  "caption": {
+   "en": "Tiered termite nest against a forest tree",
+   "fr": "Nid de termites en étages au pied d’un arbre",
+   "es": "Nido de termitas escalonado al pie de un árbol"
+  }
+ },
+ {
+  "src": "/assets/gallery/termite-mound.jpg",
+  "category": "science",
+  "caption": {
+   "en": "A mushroom-shaped termite mound on the forest floor",
+   "fr": "Une termitière en forme de champignon sur le sol forestier",
+   "es": "Un termitero en forma de seta en el suelo del bosque"
+  }
+ },
+ {
+  "src": "/assets/gallery/forest-fruits.jpg",
+  "category": "plants",
+  "caption": {
+   "en": "Forest fruits found on site, awaiting identification",
+   "fr": "Fruits de la forêt trouvés sur le site, en attente d’identification",
+   "es": "Frutos del bosque hallados en el terreno, pendientes de identificación"
+  }
+ },
+ {
+  "src": "/assets/gallery/forest-tubers.jpg",
+  "category": "plants",
+  "caption": {
+   "en": "Tubers from the forest, awaiting identification",
+   "fr": "Tubercules de la forêt, en attente d’identification",
+   "es": "Tubérculos del bosque, pendientes de identificación"
+  }
+ },
+ {
+  "src": "/assets/gallery/road-to-site.jpg",
+  "category": "rivers",
+  "caption": {
+   "en": "The red-earth road through the forest to the site",
+   "fr": "La piste de terre rouge à travers la forêt jusqu’au site",
+   "es": "El camino de tierra roja a través del bosque hasta el terreno"
+  }
+ },
+ {
+  "src": "/assets/gallery/elevated-frame.jpg",
+  "category": "development",
+  "caption": {
+   "en": "Raising the timber frame of an elevated building on stilts",
+   "fr": "Montage de la charpente d’un bâtiment surélevé sur pilotis",
+   "es": "Montaje de la estructura de madera de un edificio elevado sobre pilotes"
+  }
+ },
+ {
+  "video": "/assets/gallery/building-the-frame.mp4",
+  "poster": "/assets/gallery/building-the-frame-poster.jpg",
+  "category": "development",
+  "caption": {
+   "en": "The team at work on the timber frame",
+   "fr": "L’équipe au travail sur la charpente",
+   "es": "El equipo trabajando en la estructura de madera"
+  }
+ },
+ {
+  "src": "/assets/gallery/on-site.jpg",
+  "category": "development",
+  "caption": {
+   "en": "On the construction site",
+   "fr": "Sur le chantier",
+   "es": "En la obra"
+  }
+ },
+ {
+  "src": "/assets/gallery/community-meeting.jpg",
+  "category": "community",
+  "caption": {
+   "en": "Meeting members of the local community",
+   "fr": "Rencontre avec des membres de la communauté locale",
+   "es": "Encuentro con miembros de la comunidad local"
+  }
+ },
+ {
+  "src": "/assets/gallery/forest-walk-community.jpg",
+  "category": "community",
+  "caption": {
+   "en": "Exploring the forest with members of the local community",
+   "fr": "Exploration de la forêt avec des membres de la communauté locale",
+   "es": "Explorando el bosque con miembros de la comunidad local"
+  }
+ },
+ {
+  "src": "/assets/gallery/team-member.jpg",
+  "category": "community",
+  "caption": {
+   "en": "A member of the team on site",
+   "fr": "Une membre de l’équipe sur le site",
+   "es": "Una integrante del equipo en el terreno"
+  }
+ }
+]
