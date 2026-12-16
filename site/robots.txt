@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://www.ecoparkafrica.com/sitemap.xml
+Sitemap: https://ecoparkafrica.com/sitemap.xml

@@ -19,7 +19,7 @@ import art
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "src")
 OUT = os.path.join(ROOT, "site")
-DOMAIN = "https://www.ecoparkafrica.com"
+DOMAIN = "https://ecoparkafrica.com"
 FOUNDATION = "https://www.tsolepoufoundation.org"
 LANGS = ["en", "fr", "es"]          # English first, then French, then Spanish
 LOCALE = {"en": "en_GB", "fr": "fr_FR", "es": "es_ES"}
