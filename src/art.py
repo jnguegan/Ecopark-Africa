@@ -116,7 +116,31 @@ def forest_svg(seed=7):
     return "".join(out)
 
 
+def logo_emblem_svg():
+    """Final EcoPark Africa emblem: Africa as a window onto the misty rainforest,
+    gold dot on the project site in southern Cameroon, inside a gold-ringed circle."""
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), "africa.json")))
+    A, (sx, sy) = d["d"], d["site"]
+    forest = forest_svg()
+    inner = forest[forest.index(">") + 1:forest.rindex("</svg>")]
+    s, tx, ty = 0.72, 56, 48
+    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">'
+            f'<defs><clipPath id="africa"><path d="{A}"/></clipPath></defs>'
+            '<circle cx="200" cy="200" r="196" fill="#103B28"/>'
+            f'<circle cx="200" cy="200" r="184" fill="none" stroke="{GOLD}" stroke-width="5"/>'
+            f'<g transform="translate({tx},{ty}) scale({s})"><g clip-path="url(#africa)">'
+            f'<svg x="-260" y="-150" width="1000" height="563" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice">{inner}</svg></g>'
+            f'<path d="{A}" fill="none" stroke="{GOLD}" stroke-width="5" stroke-linejoin="round"/>'
+            f'<circle cx="{sx:.1f}" cy="{sy:.1f}" r="20" fill="none" stroke="#F7F5ED" stroke-width="5"/>'
+            f'<circle cx="{sx:.1f}" cy="{sy:.1f}" r="11" fill="{GOLD}"/></g></svg>')
+
+
 def emblem(color=GOLD, size=None, cls="emblem"):
+    return f'<img class="{cls}" src="/assets/logo-emblem.svg" alt="" width="64" height="64">'
+
+
+def line_emblem(color=GOLD, size=None, cls="emblem"):
     s = f' width="{size}" height="{size}"' if size else ""
     return (f'<svg class="{cls}" viewBox="0 0 64 64"{s} aria-hidden="true" focusable="false">'
             f'<circle cx="32" cy="32" r="30" fill="none" stroke="{color}" stroke-width="1.6"/>'
@@ -128,10 +152,7 @@ def emblem(color=GOLD, size=None, cls="emblem"):
 
 
 def favicon_svg():
-    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">'
-            '<circle cx="32" cy="32" r="32" fill="#103B28"/>'
-            + emblem().split('aria-hidden="true" focusable="false">', 1)[1].replace('</svg>', '')
-            + '</svg>')
+    return logo_emblem_svg()
 
 
 ICONS = {

@@ -63,7 +63,7 @@ p{margin:0 0 1.1em}
 .hdr .wrap{display:flex;align-items:center;gap:28px;max-width:1400px}
 .hdr.scrolled{background:rgba(247,245,237,.94);color:var(--deep);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line);padding:12px 0}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
-.brand .emblem{width:44px;height:44px}
+.brand .emblem{width:52px;height:52px}
 .brand b{display:block;font:500 25px/1 var(--serif);letter-spacing:.01em}
 .brand small{display:block;font:600 9.5px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;opacity:.75;margin-top:5px}
 .quick{display:flex;gap:26px}
@@ -80,7 +80,7 @@ p{margin:0 0 1.1em}
 .menu-btn i::before,.menu-btn i::after{content:"";height:1.5px;background:currentColor;display:block}
 .menu-btn i::after{width:16px;justify-self:end}
 @media (max-width:1180px){.quick{display:none}}
-@media (max-width:760px){.hdr .btn,.hdr .langs{display:none}.menu-btn span{display:none}.brand b{font-size:21px}.brand .emblem{width:38px;height:38px}}
+@media (max-width:760px){.hdr .btn,.hdr .langs{display:none}.menu-btn span{display:none}.brand b{font-size:21px}.brand .emblem{width:44px;height:44px}}
 
 /* overlay menu */
 .menu{position:fixed;inset:0;z-index:100;background:var(--deep);color:var(--ivory);display:grid;grid-template-rows:auto 1fr;opacity:0;visibility:hidden;transition:opacity .45s var(--ease),visibility .45s;overflow:auto}

@@ -419,7 +419,7 @@ def page(lang, key, pg, ui, body_override=None):
     ld = ""
     if key == "home":
         ld = json.dumps({"@context": "https://schema.org", "@type": "Organization", "name": "EcoPark Africa",
-                         "url": DOMAIN + "/", "logo": DOMAIN + "/assets/favicon.svg", "slogan": ui["slogan"],
+                         "url": DOMAIN + "/", "logo": DOMAIN + "/assets/logo-emblem.png", "slogan": ui["slogan"],
                          "parentOrganization": {"@type": "Organization", "name": "Tsolepou Foundation", "url": FOUNDATION}},
                         ensure_ascii=False)
         ld = f'<script type="application/ld+json">{ld}</script>'
@@ -494,9 +494,12 @@ def main():
         fh.write(art.forest_svg())
     with open(os.path.join(OUT, "assets", "favicon.svg"), "w") as fh:
         fh.write(art.favicon_svg())
+    with open(os.path.join(OUT, "assets", "logo-emblem.svg"), "w") as fh:
+        fh.write(art.logo_emblem_svg())
     try:
         import cairosvg
         cairosvg.svg2png(bytestring=art.favicon_svg().encode(), write_to=os.path.join(OUT, "assets", "favicon.png"), output_width=256)
+        cairosvg.svg2png(bytestring=art.logo_emblem_svg().encode(), write_to=os.path.join(OUT, "assets", "logo-emblem.png"), output_width=1024)
         if not os.path.exists(os.path.join(OUT, "assets", "og-image.png")):
             cairosvg.svg2png(bytestring=art.forest_svg().encode(), write_to=os.path.join(OUT, "assets", "og-image.png"), output_width=1200, output_height=630)
     except ImportError:
