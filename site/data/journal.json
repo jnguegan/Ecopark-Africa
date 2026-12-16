@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2026-12-16",
+    "category": {"en": "Project milestone", "fr": "Étape du projet", "es": "Hito del proyecto"},
+    "title": {"en": "The EcoPark Africa website is live", "fr": "Le site d’EcoPark Africa est en ligne", "es": "La web de EcoPark Africa ya está en línea"},
+    "body": {
+      "en": "EcoPark Africa, the environmental and sustainable tourism initiative of the Tsolepou Foundation, now has its own website.\n\nThis journal will follow the project step by step, from forest exploration and the first species identified on the site to environmental assessments, cabin construction and new partnerships. You can register your interest or subscribe to our newsletter to be kept informed.",
+      "fr": "EcoPark Africa, l’initiative environnementale et d’écotourisme de la Fondation Tsolepou, dispose désormais de son propre site internet.\n\nCe journal suivra le projet pas à pas : exploration de la forêt, premières espèces identifiées sur le site, études environnementales, construction des cabanes et nouveaux partenariats. Vous pouvez manifester votre intérêt ou vous abonner à notre lettre d’information pour être tenu informé.",
+      "es": "EcoPark Africa, la iniciativa medioambiental y de turismo sostenible de la Fundación Tsolepou, ya tiene su propia página web.\n\nEste diario seguirá el proyecto paso a paso: la exploración del bosque, las primeras especies identificadas en el terreno, los estudios ambientales, la construcción de las cabañas y las nuevas colaboraciones. Puede registrar su interés o suscribirse a nuestro boletín para mantenerse informado."
+    }
+  }
+]
