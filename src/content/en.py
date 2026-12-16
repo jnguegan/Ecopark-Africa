@@ -126,8 +126,8 @@ PAGES["home"] = {
         {"t": "split", "tone": "dark", "img": "wellness-feature", "ico": "spa", "rev": True,
          "eyebrow": "The Forest Wellness Retreat", "h2": "Reconnect. Restore. <em>Revitalise.</em>",
          "body": ["Step away from everyday life and into the rhythm of the rainforest. The Forest Wellness Retreat is the heart of EcoPark Africa: a place to reconnect with nature and leave with new energy.",
-                  "Walk barefoot on the forest floor, practise yoga and meditation among the giant trees, and let massage and spa therapies restore body and mind."],
-         "list": ["Barefoot forest walks and forest immersion", "Yoga, meditation and breathwork", "Massage, body therapies and forest spa", "Retreats from a weekend to a full week"],
+                  "Walk the forest trails with a guide, practise yoga and meditation among the giant trees, and let massage and spa therapies restore body and mind."],
+         "list": ["Guided forest walks and forest immersion", "Yoga, meditation and breathwork", "Massage, body therapies and forest spa", "Retreats from a weekend to a full week"],
          "ctas": [("Discover the Wellness Retreat", "@wellness")]},
         {"t": "split", "img": "home-intro", "alt": "Giant trees of the equatorial rainforest", "ico": "tree",
          "eyebrow": "A new destination is taking shape",
@@ -568,7 +568,7 @@ PAGES["privacy"] = {
 # ------------------------------------------------------------------ FOREST WELLNESS RETREAT
 PAGES["wellness"] = {
     "title": "Forest Wellness Retreat | Nature-based wellbeing in the rainforest | EcoPark Africa",
-    "desc": "The Forest Wellness Retreat at EcoPark Africa: barefoot forest walks, forest immersion, meditation, yoga, massage and spa therapies in the equatorial rainforest of southern Cameroon.",
+    "desc": "The Forest Wellness Retreat at EcoPark Africa: guided forest walks, forest immersion, meditation, yoga, massage and spa therapies in the equatorial rainforest of southern Cameroon.",
     "sections": [
         {"t": "phero", "img": "hero-wellness", "alt": "Morning mist among the giant trees of the rainforest",
          "h1": "The Forest <em>Wellness</em> Retreat",
@@ -576,12 +576,12 @@ PAGES["wellness"] = {
         {"t": "split", "img": "wellness-intro", "alt": "A quiet path through the rainforest", "ico": "spa",
          "eyebrow": "Nature-based wellness", "h2": "An adventure <em>inward</em>",
          "body": ["The Forest Wellness Retreat is the heart of the EcoPark Africa experience: a place to step away from everyday life and reconnect with nature.",
-                  "Walk barefoot on the forest floor, breathe the fresh air of the rainforest, move your body, quiet your mind and let the rhythm of the forest slow you down.",
+                  "Walk the forest trails with a guide, breathe the fresh air of the rainforest, move your body, quiet your mind and let the rhythm of the forest slow you down.",
                   "Guests come not only to discover the forest, but to rest, recharge and return home revitalised, with new energy and a new connection to the natural world."]},
         {"t": "cards", "tone": "alt", "eyebrow": "Wellness experiences", "h2": "Reconnect with <em>nature</em>",
          "lead": "A programme of nature-based experiences for body and mind, guided by our team and by qualified practitioners.",
          "items": [
-             {"ico": "leaf", "h": "Barefoot forest walks", "p": "Feel the earth, leaves and roots under your feet on guided barefoot paths prepared with care."},
+             {"ico": "leaf", "h": "Guided forest walks", "p": "Explore the forest on guided trails, safely and with proper footwear. Barefoot time is kept to the prepared lawns of our common area."},
              {"ico": "tree", "h": "Forest immersion", "p": "Slow, mindful walks that open all your senses to the sounds, scents and light of the rainforest."},
              {"ico": "spa", "h": "Meditation", "p": "Guided meditation on wooden platforms among the trees, at sunrise and at dusk."},
              {"ico": "heart", "h": "Yoga and movement", "p": "Yoga, stretching and breathwork on open-air wooden decks overlooking the canopy."},
@@ -595,7 +595,7 @@ PAGES["wellness"] = {
          "lead": "An example of a day. Each programme will be adapted to its guests.",
          "items": [
              ("Sunrise", "Wake with the forest", "Birdsong, a warm infusion and gentle yoga on the deck as the mist lifts."),
-             ("Morning", "Barefoot and forest immersion", "A guided barefoot walk and slow immersion among the giant trees."),
+             ("Morning", "Guided forest immersion", "A guided walk and slow immersion among the giant trees."),
              ("Midday", "Nourish and rest", "A fresh local lunch, then quiet time in your cabin or on the terraces."),
              ("Afternoon", "Massage, spa or adventure", "A massage or body treatment, time in the spa, or a guided hike to the river."),
              ("Sunset", "Meditation under the canopy", "Guided meditation and breathwork as the forest moves from day to night."),
@@ -604,7 +604,7 @@ PAGES["wellness"] = {
         {"t": "cards", "tone": "alt", "numbered": True, "eyebrow": "Retreat programmes", "h2": "Choose your <em>retreat</em>",
          "items": [
              {"h": "Weekend Reset", "p": "Two nights to slow down, breathe and recharge."},
-             {"h": "Revitalise · 3 nights", "p": "Yoga, meditation, barefoot walks and a massage to restore your energy."},
+             {"h": "Revitalise · 3 nights", "p": "Yoga, meditation, guided forest walks and a massage to restore your energy."},
              {"h": "Deep Retreat · 7 nights", "p": "A full week of immersion, movement, therapies and rest."},
              {"h": "Couples' retreat", "p": "Yoga together, massages for two and private time in a romantic cabin."},
              {"h": "Corporate wellness retreat", "p": "Team retreats to recharge, reconnect and refocus in nature."},

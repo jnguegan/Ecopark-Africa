@@ -124,8 +124,8 @@ PAGES["home"] = {
         {"t": "split", "tone": "dark", "img": "wellness-feature", "ico": "spa", "rev": True,
          "eyebrow": "La retraite bien-être en forêt", "h2": "Se reconnecter. Se ressourcer. <em>Se revitaliser.</em>",
          "body": ["Quittez le quotidien et entrez dans le rythme de la forêt tropicale. La retraite bien-être en forêt est le cœur d’EcoPark Africa : un lieu pour renouer avec la nature et repartir plein d’une énergie nouvelle.",
-                  "Marchez pieds nus sur le sol forestier, pratiquez le yoga et la méditation parmi les arbres géants, et laissez massages et soins spa ressourcer le corps et l’esprit."],
-         "list": ["Marches pieds nus et immersion en forêt", "Yoga, méditation et respiration", "Massages, soins corporels et spa en forêt", "Des retraites d’un week-end à une semaine"],
+                  "Parcourez les sentiers de la forêt avec un guide, pratiquez le yoga et la méditation parmi les arbres géants, et laissez massages et soins spa ressourcer le corps et l’esprit."],
+         "list": ["Marches guidées et immersion en forêt", "Yoga, méditation et respiration", "Massages, soins corporels et spa en forêt", "Des retraites d’un week-end à une semaine"],
          "ctas": [("Découvrir la retraite bien-être", "@wellness")]},
         {"t": "split", "img": "home-intro", "alt": "Arbres géants de la forêt équatoriale", "ico": "tree",
          "eyebrow": "Une nouvelle destination prend forme",
@@ -551,7 +551,7 @@ PAGES["privacy"] = {
 # ------------------------------------------------------------------ RETRAITE BIEN-ÊTRE
 PAGES["wellness"] = {
     "title": "Retraite bien-être en forêt | Le bien-être au cœur de la nature | EcoPark Africa",
-    "desc": "La retraite bien-être en forêt d’EcoPark Africa : marches pieds nus, immersion en forêt, méditation, yoga, massages et soins spa dans la forêt équatoriale du sud du Cameroun.",
+    "desc": "La retraite bien-être en forêt d’EcoPark Africa : marches guidées, immersion en forêt, méditation, yoga, massages et soins spa dans la forêt équatoriale du sud du Cameroun.",
     "sections": [
         {"t": "phero", "img": "hero-wellness", "alt": "Brume matinale parmi les arbres géants de la forêt",
          "h1": "La retraite <em>bien-être</em> en forêt",
@@ -559,12 +559,12 @@ PAGES["wellness"] = {
         {"t": "split", "img": "wellness-intro", "alt": "Un sentier paisible dans la forêt tropicale", "ico": "spa",
          "eyebrow": "Le bien-être par la nature", "h2": "Une aventure <em>intérieure</em>",
          "body": ["La retraite bien-être en forêt est le cœur de l’expérience EcoPark Africa : un lieu pour s’éloigner du quotidien et renouer avec la nature.",
-                  "Marchez pieds nus sur le sol forestier, respirez l’air pur de la forêt tropicale, bougez, apaisez votre esprit et laissez le rythme de la forêt vous ralentir.",
+                  "Parcourez les sentiers de la forêt avec un guide, respirez l’air pur de la forêt tropicale, bougez, apaisez votre esprit et laissez le rythme de la forêt vous ralentir.",
                   "Nos hôtes ne viennent pas seulement découvrir la forêt, mais se reposer, se ressourcer et rentrer chez eux revitalisés, avec une énergie nouvelle et un lien renouvelé avec la nature."]},
         {"t": "cards", "tone": "alt", "eyebrow": "Expériences bien-être", "h2": "Renouer avec la <em>nature</em>",
          "lead": "Un programme d’expériences au contact de la nature, pour le corps et l’esprit, encadré par notre équipe et par des praticiens qualifiés.",
          "items": [
-             {"ico": "leaf", "h": "Marches pieds nus en forêt", "p": "Sentez la terre, les feuilles et les racines sous vos pieds, sur des sentiers pieds nus guidés et préparés avec soin."},
+             {"ico": "leaf", "h": "Marches guidées en forêt", "p": "Explorez la forêt sur des sentiers guidés, en toute sécurité et avec des chaussures adaptées. Les moments pieds nus sont réservés aux pelouses aménagées de notre espace commun."},
              {"ico": "tree", "h": "Immersion en forêt", "p": "Des marches lentes et attentives qui éveillent tous vos sens aux sons, aux parfums et à la lumière de la forêt."},
              {"ico": "spa", "h": "Méditation", "p": "Méditation guidée sur des plateformes en bois parmi les arbres, au lever du soleil et au crépuscule."},
              {"ico": "heart", "h": "Yoga et mouvement", "p": "Yoga, étirements et respiration sur des terrasses en bois en plein air, face à la canopée."},
@@ -578,7 +578,7 @@ PAGES["wellness"] = {
          "lead": "Un exemple de journée. Chaque programme sera adapté à ses participants.",
          "items": [
              ("Lever du soleil", "S’éveiller avec la forêt", "Le chant des oiseaux, une infusion chaude et un yoga doux sur la terrasse pendant que la brume se lève."),
-             ("Matin", "Pieds nus et immersion en forêt", "Une marche pieds nus guidée et une immersion lente parmi les arbres géants."),
+             ("Matin", "Immersion guidée en forêt", "Une marche guidée et une immersion lente parmi les arbres géants."),
              ("Midi", "Se nourrir et se reposer", "Un déjeuner frais et local, puis un moment calme dans votre cabane ou sur les terrasses."),
              ("Après-midi", "Massage, spa ou aventure", "Un massage ou un soin du corps, un moment au spa, ou une randonnée guidée jusqu’à la rivière."),
              ("Coucher du soleil", "Méditation sous la canopée", "Méditation guidée et respiration pendant que la forêt passe du jour à la nuit."),
@@ -587,7 +587,7 @@ PAGES["wellness"] = {
         {"t": "cards", "tone": "alt", "numbered": True, "eyebrow": "Programmes de retraite", "h2": "Choisissez votre <em>retraite</em>",
          "items": [
              {"h": "Week-end ressourcement", "p": "Deux nuits pour ralentir, respirer et recharger ses batteries."},
-             {"h": "Revitalisation · 3 nuits", "p": "Yoga, méditation, marches pieds nus et un massage pour retrouver votre énergie."},
+             {"h": "Revitalisation · 3 nuits", "p": "Yoga, méditation, marches guidées en forêt et un massage pour retrouver votre énergie."},
              {"h": "Retraite profonde · 7 nuits", "p": "Une semaine complète d’immersion, de mouvement, de soins et de repos."},
              {"h": "Retraite en couple", "p": "Yoga à deux, massages en duo et moments privés dans une cabane romantique."},
              {"h": "Retraite bien-être d’entreprise", "p": "Des séminaires pour se ressourcer, se retrouver et se recentrer en pleine nature."},

@@ -124,8 +124,8 @@ PAGES["home"] = {
         {"t": "split", "tone": "dark", "img": "wellness-feature", "ico": "spa", "rev": True,
          "eyebrow": "El retiro de bienestar en el bosque", "h2": "Reconectar. Restaurar. <em>Revitalizar.</em>",
          "body": ["Deje atrás la rutina y entre en el ritmo de la selva. El retiro de bienestar en el bosque es el corazón de EcoPark Africa: un lugar para reconectar con la naturaleza y marcharse con energía renovada.",
-                  "Camine descalzo sobre el suelo del bosque, practique yoga y meditación entre árboles gigantes y deje que los masajes y tratamientos de spa restauren cuerpo y mente."],
-         "list": ["Paseos descalzos e inmersión en el bosque", "Yoga, meditación y respiración", "Masajes, terapias corporales y spa en el bosque", "Retiros de un fin de semana a una semana"],
+                  "Recorra los senderos del bosque con un guía, practique yoga y meditación entre árboles gigantes y deje que los masajes y tratamientos de spa restauren cuerpo y mente."],
+         "list": ["Paseos guiados e inmersión en el bosque", "Yoga, meditación y respiración", "Masajes, terapias corporales y spa en el bosque", "Retiros de un fin de semana a una semana"],
          "ctas": [("Descubrir el retiro de bienestar", "@wellness")]},
         {"t": "split", "img": "home-intro", "alt": "Árboles gigantes de la selva ecuatorial", "ico": "tree",
          "eyebrow": "Un nuevo destino toma forma",
@@ -551,7 +551,7 @@ PAGES["privacy"] = {
 # ------------------------------------------------------------------ RETIRO DE BIENESTAR
 PAGES["wellness"] = {
     "title": "Retiro de bienestar en el bosque | Bienestar en plena naturaleza | EcoPark Africa",
-    "desc": "El retiro de bienestar en el bosque de EcoPark Africa: paseos descalzos, inmersión en el bosque, meditación, yoga, masajes y tratamientos de spa en la selva ecuatorial del sur de Camerún.",
+    "desc": "El retiro de bienestar en el bosque de EcoPark Africa: paseos guiados, inmersión en el bosque, meditación, yoga, masajes y tratamientos de spa en la selva ecuatorial del sur de Camerún.",
     "sections": [
         {"t": "phero", "img": "hero-wellness", "alt": "Niebla matinal entre los árboles gigantes de la selva",
          "h1": "El retiro de <em>bienestar</em> en el bosque",
@@ -559,12 +559,12 @@ PAGES["wellness"] = {
         {"t": "split", "img": "wellness-intro", "alt": "Un sendero tranquilo en la selva", "ico": "spa",
          "eyebrow": "Bienestar a través de la naturaleza", "h2": "Una aventura <em>interior</em>",
          "body": ["El retiro de bienestar en el bosque es el corazón de la experiencia EcoPark Africa: un lugar para alejarse de la rutina y reconectar con la naturaleza.",
-                  "Camine descalzo sobre el suelo del bosque, respire el aire puro de la selva, mueva el cuerpo, calme la mente y deje que el ritmo del bosque le haga bajar el ritmo.",
+                  "Recorra los senderos del bosque con un guía, respire el aire puro de la selva, mueva el cuerpo, calme la mente y deje que el ritmo del bosque le haga bajar el ritmo.",
                   "Nuestros huéspedes no vienen solo a descubrir el bosque, sino a descansar, recargarse y volver a casa revitalizados, con nueva energía y una nueva conexión con la naturaleza."]},
         {"t": "cards", "tone": "alt", "eyebrow": "Experiencias de bienestar", "h2": "Reconectar con la <em>naturaleza</em>",
          "lead": "Un programa de experiencias en la naturaleza para el cuerpo y la mente, guiado por nuestro equipo y por profesionales cualificados.",
          "items": [
-             {"ico": "leaf", "h": "Paseos descalzos por el bosque", "p": "Sienta la tierra, las hojas y las raíces bajo los pies en senderos guiados preparados con cuidado para caminar descalzo."},
+             {"ico": "leaf", "h": "Paseos guiados por el bosque", "p": "Explore el bosque por senderos guiados, con seguridad y con el calzado adecuado. Los momentos descalzos se reservan al césped preparado de nuestra zona común."},
              {"ico": "tree", "h": "Inmersión en el bosque", "p": "Paseos lentos y conscientes que abren todos los sentidos a los sonidos, aromas y luz de la selva."},
              {"ico": "spa", "h": "Meditación", "p": "Meditación guiada en plataformas de madera entre los árboles, al amanecer y al atardecer."},
              {"ico": "heart", "h": "Yoga y movimiento", "p": "Yoga, estiramientos y respiración en terrazas de madera al aire libre con vistas al dosel."},
@@ -578,7 +578,7 @@ PAGES["wellness"] = {
          "lead": "Un ejemplo de día. Cada programa se adaptará a sus participantes.",
          "items": [
              ("Amanecer", "Despertar con el bosque", "Canto de aves, una infusión caliente y yoga suave en la terraza mientras se levanta la niebla."),
-             ("Mañana", "Descalzos e inmersión en el bosque", "Un paseo descalzo guiado y una inmersión lenta entre los árboles gigantes."),
+             ("Mañana", "Inmersión guiada en el bosque", "Un paseo guiado y una inmersión lenta entre los árboles gigantes."),
              ("Mediodía", "Nutrirse y descansar", "Un almuerzo fresco y local, y después un rato de calma en su cabaña o en las terrazas."),
              ("Tarde", "Masaje, spa o aventura", "Un masaje o tratamiento corporal, tiempo en el spa o una excursión guiada hasta el río."),
              ("Atardecer", "Meditación bajo el dosel", "Meditación guiada y respiración mientras el bosque pasa del día a la noche."),
@@ -587,7 +587,7 @@ PAGES["wellness"] = {
         {"t": "cards", "tone": "alt", "numbered": True, "eyebrow": "Programas de retiro", "h2": "Elija su <em>retiro</em>",
          "items": [
              {"h": "Fin de semana para recargarse", "p": "Dos noches para bajar el ritmo, respirar y recargar energía."},
-             {"h": "Revitalizar · 3 noches", "p": "Yoga, meditación, paseos descalzos y un masaje para recuperar la energía."},
+             {"h": "Revitalizar · 3 noches", "p": "Yoga, meditación, paseos guiados por el bosque y un masaje para recuperar la energía."},
              {"h": "Retiro profundo · 7 noches", "p": "Una semana completa de inmersión, movimiento, terapias y descanso."},
              {"h": "Retiro en pareja", "p": "Yoga juntos, masajes para dos y tiempo privado en una cabaña romántica."},
              {"h": "Retiro de bienestar para empresas", "p": "Retiros de equipo para recargarse, reconectar y volver a centrarse en la naturaleza."},
