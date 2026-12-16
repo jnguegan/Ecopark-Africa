@@ -351,7 +351,7 @@ RENDER = {"hero": r_hero, "phero": r_phero, "split": r_split, "cards": r_cards, 
 # ---------- chrome ----------
 def brand(ui, tag="a", lang="en"):
     return (f'<a class="brand" href="{url(lang, "home")}" aria-label="EcoPark Africa — {E(ui["nav"]["home"])}">'
-            f'{art.emblem()}<span><b>EcoPark Africa</b><small>{E(ui["brand_sub"])}</small></span></a>')
+            f'{art.emblem()}<span><b>EcoPark Africa</b></span></a>')
 
 
 def langs(lang, key, ui):
