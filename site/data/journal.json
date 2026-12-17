@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-17",
+  "category": {
+   "en": "From the field",
+   "fr": "Sur le terrain",
+   "es": "Desde el terreno"
+  },
+  "title": {
+   "en": "A walk through the forest",
+   "fr": "Une promenade dans la forêt",
+   "es": "Un paseo por el bosque"
+  },
+  "body": {
+   "en": "New photographs and videos from the site show the forest as visitors will discover it: giant trees with sweeping buttress roots, tall pale trunks, morning light filtering through the canopy, and gardens of cassava, maize and papaya at the forest edge.\n\nYou can now see the forest in motion at the top of our homepage, and the new images are in the gallery.",
+   "fr": "De nouvelles photos et vidéos du site montrent la forêt telle que les visiteurs la découvriront : arbres géants aux larges contreforts, grands troncs clairs, lumière du matin filtrant à travers la canopée, et cultures de manioc, de maïs et de papayers en lisière de forêt.\n\nLa forêt est désormais visible en mouvement en haut de notre page d’accueil, et les nouvelles images sont dans la galerie.",
+   "es": "Nuevas fotografías y vídeos del terreno muestran el bosque tal como lo descubrirán los visitantes: árboles gigantes con amplias raíces tabulares, troncos altos y claros, la luz de la mañana filtrándose por el dosel y cultivos de yuca, maíz y papaya en el borde del bosque.\n\nYa puede ver el bosque en movimiento en la parte superior de nuestra página de inicio, y las nuevas imágenes están en la galería."
+  }
+ },
+ {
   "date": "2026-12-16",
   "category": {
    "en": "From the field",

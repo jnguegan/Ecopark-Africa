@@ -26,6 +26,11 @@
   if (closeBtn) closeBtn.addEventListener("click", function () { setMenu(false); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu && menu.classList.contains("open")) setMenu(false); });
 
+  /* respect reduced motion: no autoplaying banner video */
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    $$(".hero-bg video").forEach(function (v) { v.removeAttribute("autoplay"); v.pause(); });
+  }
+
   /* reveal on scroll */
   var rv = $$(".rv");
   if ("IntersectionObserver" in window) {

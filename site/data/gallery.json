@@ -1,5 +1,133 @@
 [
  {
+  "src": "/assets/gallery/sunlight-through-trees.jpg",
+  "category": "rainforest",
+  "caption": {
+   "en": "Morning light through the tall trees",
+   "fr": "Lumière du matin à travers les grands arbres",
+   "es": "Luz de la mañana entre los árboles altos"
+  }
+ },
+ {
+  "video": "/assets/gallery/canopy-walk.mp4",
+  "poster": "/assets/gallery/canopy-walk-poster.jpg",
+  "category": "rainforest",
+  "caption": {
+   "en": "From the understorey to the canopy",
+   "fr": "Du sous-bois à la canopée",
+   "es": "Del sotobosque al dosel"
+  }
+ },
+ {
+  "src": "/assets/gallery/giant-tree-looking-up.jpg",
+  "category": "trees",
+  "caption": {
+   "en": "Looking up a giant buttressed tree",
+   "fr": "Un arbre géant à contreforts, vu d’en bas",
+   "es": "Un árbol gigante con raíces tabulares, visto desde abajo"
+  }
+ },
+ {
+  "src": "/assets/gallery/buttress-roots-sunlit.jpg",
+  "category": "trees",
+  "caption": {
+   "en": "Sunlit buttress roots",
+   "fr": "Contreforts baignés de soleil",
+   "es": "Raíces tabulares bañadas por el sol"
+  }
+ },
+ {
+  "src": "/assets/gallery/buttress-tree-2.jpg",
+  "category": "trees",
+  "caption": {
+   "en": "A giant of the forest",
+   "fr": "Un géant de la forêt",
+   "es": "Un gigante del bosque"
+  }
+ },
+ {
+  "src": "/assets/gallery/tall-tree-canopy.jpg",
+  "category": "trees",
+  "caption": {
+   "en": "A tall tree rising above the understorey",
+   "fr": "Un grand arbre s’élevant au-dessus du sous-bois",
+   "es": "Un árbol alto que se eleva sobre el sotobosque"
+  }
+ },
+ {
+  "src": "/assets/gallery/white-trunk-forest.jpg",
+  "category": "rainforest",
+  "caption": {
+   "en": "Pale trunks in the forest",
+   "fr": "Troncs clairs dans la forêt",
+   "es": "Troncos claros en el bosque"
+  }
+ },
+ {
+  "src": "/assets/gallery/morning-light-forest.jpg",
+  "category": "rainforest",
+  "caption": {
+   "en": "Sun breaking through the forest",
+   "fr": "Le soleil perce à travers la forêt",
+   "es": "El sol atraviesa el bosque"
+  }
+ },
+ {
+  "src": "/assets/gallery/forest-foliage.jpg",
+  "category": "rainforest",
+  "caption": {
+   "en": "Layers of leaves in the forest",
+   "fr": "Des étages de feuillage dans la forêt",
+   "es": "Capas de hojas en el bosque"
+  }
+ },
+ {
+  "src": "/assets/gallery/forest-undergrowth.jpg",
+  "category": "rivers",
+  "caption": {
+   "en": "The green undergrowth of the site",
+   "fr": "Le sous-bois verdoyant du site",
+   "es": "El sotobosque verde del terreno"
+  }
+ },
+ {
+  "src": "/assets/gallery/papaya-tree.jpg",
+  "category": "plants",
+  "caption": {
+   "en": "A papaya tree in fruit on the site",
+   "fr": "Un papayer chargé de fruits sur le site",
+   "es": "Un papayo cargado de frutos en el terreno"
+  }
+ },
+ {
+  "src": "/assets/gallery/cassava-leaf.jpg",
+  "category": "plants",
+  "caption": {
+   "en": "Cassava (manioc) leaves",
+   "fr": "Feuilles de manioc",
+   "es": "Hojas de yuca (mandioca)"
+  }
+ },
+ {
+  "src": "/assets/gallery/forest-edge-gardens.jpg",
+  "category": "community",
+  "caption": {
+   "en": "Gardens of cassava and maize at the forest edge",
+   "fr": "Cultures de manioc et de maïs en lisière de forêt",
+   "es": "Cultivos de yuca y maíz en el borde del bosque"
+  }
+ },
+ {
+  "video": "/assets/gallery/forest-edge.mp4",
+  "poster": "/assets/gallery/forest-edge-poster.jpg",
+  "category": "community",
+  "caption": {
+   "en": "Gardens at the edge of the forest",
+   "fr": "Les cultures en lisière de forêt",
+   "es": "Los cultivos en el borde del bosque"
+  }
+ },
+ {
   "video": "/assets/gallery/forest-walk.mp4",
   "poster": "/assets/gallery/forest-walk-poster.jpg",
   "category": "rainforest",
