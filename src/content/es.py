@@ -26,7 +26,7 @@ UI = {
         "contact": "Contacto", "journal": "Diario del proyecto", "register-interest": "Registre su interés",
         "legal": "Aviso legal", "privacy": "Privacidad", "thank-you": "Gracias",
     },
-    "footer_about": "Una iniciativa de ecoturismo, conservación de la selva tropical y desarrollo sostenible en el sur de Camerún, cerca de la frontera con Gabón.",
+    "footer_about": "Una iniciativa de ecoturismo, conservación de la selva tropical y desarrollo sostenible en el centro de Camerún.",
     "footer_explore": "Explorar",
     "footer_project": "El proyecto",
     "footer_statement": "EcoPark Africa es una iniciativa de la Fundación Tsolepou, constituida oficialmente en Camerún.",
@@ -113,15 +113,15 @@ UI = {
 PAGES = {}
 
 PAGES["home"] = {
-    "title": "EcoPark Africa | Ecoturismo en la selva del sur de Camerún",
-    "desc": "EcoPark Africa: donde la naturaleza se encuentra con la aventura, en el corazón verde de África Central. Una iniciativa de la Fundación Tsolepou: alojamiento sostenible en la selva, descubrimiento de plantas medicinales, conservación de la fauna e investigación en la selva ecuatorial del sur de Camerún.",
+    "title": "EcoPark Africa | Ecoturismo en la selva del centro de Camerún",
+    "desc": "EcoPark Africa: donde la naturaleza se encuentra con la aventura, en el corazón verde de África Central. Una iniciativa de la Fundación Tsolepou: alojamiento sostenible en la selva, descubrimiento de plantas medicinales, conservación de la fauna e investigación en la selva ecuatorial del centro de Camerún.",
     "sections": [
         {"t": "hero", "img": "hero-home", "alt": "Selva ecuatorial entre la niebla de la mañana con una cabaña de madera elevada",
-         "eyebrow": "Fundación Tsolepou · Sur de Camerún",
+         "eyebrow": "Fundación Tsolepou · Camerún",
          "h1": "EcoPark Africa", "slogan": "Donde la naturaleza se encuentra con la aventura.",
          "tag": "Descubra las maravillas de la selva ecuatorial.",
          "ctas": [("Descubrir EcoPark Africa", "@about"), ("Descubrir el retiro de bienestar", "@wellness")],
-         "meta": "<b>Sur de Camerún</b>Golfo de Guinea · África Central"},
+         "meta": "<b>Camerún</b>Golfo de Guinea · África Central"},
         {"t": "split", "tone": "dark", "img": "wellness-feature", "ico": "spa", "rev": True,
          "eyebrow": "El retiro de bienestar en el bosque", "h2": "Reconectar. Restaurar. <em>Revitalizar.</em>",
          "body": ["Deje atrás la rutina y entre en el ritmo de la selva. El retiro de bienestar en el bosque es el corazón de EcoPark Africa: un lugar para reconectar con la naturaleza y marcharse con energía renovada.",
@@ -131,7 +131,7 @@ PAGES["home"] = {
         {"t": "split", "img": "home-intro", "alt": "Árboles gigantes de la selva ecuatorial", "ico": "tree",
          "eyebrow": "Un nuevo destino toma forma",
          "h2": "En lo más profundo de la <em>selva ecuatorial</em>",
-         "body": ["En lo más profundo de la selva ecuatorial del sur de Camerún, en la región del golfo de Guinea, está tomando forma un nuevo destino.",
+         "body": ["En lo más profundo de la selva ecuatorial del centro de Camerún, en la región del golfo de Guinea, está tomando forma un nuevo destino.",
                   "EcoPark Africa le invita a descubrir el extraordinario patrimonio natural de África Central, donde se unen árboles imponentes, una fauna diversa, plantas medicinales y paisajes forestales sobrecogedores.",
                   "Viva otra manera de viajar. Alójese entre los árboles, explore la selva, descubra siglos de conocimiento botánico tradicional y reconéctese con la naturaleza.",
                   "EcoPark Africa es una iniciativa de la Fundación Tsolepou que une turismo sostenible, conservación del medio ambiente, educación y desarrollo comunitario."],
@@ -164,14 +164,14 @@ PAGES["home"] = {
 
 PAGES["about"] = {
     "title": "Quiénes somos | EcoPark Africa, un nuevo destino en África Central",
-    "desc": "EcoPark Africa es un proyecto de ecoturismo y conservación en la selva ecuatorial del sur de Camerún, cerca de la frontera con Gabón. Nuestra visión, misión y valores.",
+    "desc": "EcoPark Africa es un proyecto de ecoturismo y conservación en la selva ecuatorial del centro de Camerún. Nuestra visión, misión y valores.",
     "sections": [
-        {"t": "phero", "img": "hero-about", "alt": "Dosel de la selva en el sur de Camerún",
+        {"t": "phero", "img": "hero-about", "alt": "Dosel de la selva en el centro de Camerún",
          "h1": "Un nuevo destino en el corazón de <em>África Central</em>",
-         "lead": "Un proyecto de ecoturismo y conservación en la selva ecuatorial del sur de Camerún, cerca de la frontera con Gabón."},
+         "lead": "Un proyecto de ecoturismo y conservación en la selva ecuatorial del centro de Camerún."},
         {"t": "split", "img": "about-intro", "alt": "Sendero entre árboles gigantes", "ico": "compass",
          "eyebrow": "Sobre EcoPark Africa", "h2": "Un turismo que <em>respeta</em> el bosque",
-         "body": ["EcoPark Africa es un ambicioso proyecto de turismo ecológico y conservación situado en la selva ecuatorial del sur de Camerún, cerca de la frontera con Gabón.",
+         "body": ["EcoPark Africa es un ambicioso proyecto de turismo ecológico y conservación situado en la selva ecuatorial del centro de Camerún.",
                   "El proyecto busca establecer una relación armoniosa entre el turismo, la protección del medio ambiente, el descubrimiento científico y el desarrollo comunitario sostenible.",
                   "En lugar de convertir la selva en un complejo turístico convencional, EcoPark Africa quiere crear experiencias que respeten su entorno natural y permitan a los visitantes apreciar su extraordinaria riqueza ecológica."]},
         {"t": "cards", "tone": "alt", "cols": 2, "eyebrow": "Por qué existimos", "h2": "Visión y misión",
@@ -182,7 +182,7 @@ PAGES["about"] = {
         {"t": "checks", "eyebrow": "Lo que nos guía", "h2": "Nuestros valores", "cols": 3, "tone": "alt",
          "items": ["Responsabilidad medioambiental", "Conservación de la biodiversidad", "Respeto por el conocimiento tradicional",
                    "Desarrollo sostenible", "Educación y descubrimiento", "Participación comunitaria", "Autenticidad"]},
-        {"t": "split", "id": "communities", "img": "about-community", "alt": "Miembros de la comunidad en el sur de Camerún", "ico": "people", "rev": True,
+        {"t": "split", "id": "communities", "img": "about-community", "alt": "Miembros de la comunidad en el centro de Camerún", "ico": "people", "rev": True,
          "eyebrow": "Comunidades locales y patrimonio cultural", "h2": "Crecer junto a nuestras <em>comunidades</em>",
          "body": ["EcoPark Africa quiere contribuir positivamente a las comunidades del entorno mediante el turismo responsable, el empleo, la educación y la preservación del conocimiento tradicional.",
                   "El proyecto fomentará una participación real de la comunidad en el desarrollo y la preservación de este destino forestal."]},
@@ -198,7 +198,7 @@ PAGES["about"] = {
 
 PAGES["stay"] = {
     "title": "Alojamiento en EcoPark Africa | Cabañas elevadas y casas en los árboles",
-    "desc": "Dormir entre gigantes: cabañas de madera elevadas, casas en los árboles y lodges forestales proyectados en la selva ecuatorial del sur de Camerún. Registre su interés.",
+    "desc": "Dormir entre gigantes: cabañas de madera elevadas, casas en los árboles y lodges forestales proyectados en la selva ecuatorial del centro de Camerún. Registre su interés.",
     "sections": [
         {"t": "phero", "img": "hero-stay", "impression": True, "alt": "Concepto de cabaña de madera elevada en la selva",
          "h1": "Dormir entre <em>gigantes</em>",
@@ -243,7 +243,7 @@ PAGES["stay"] = {
 
 PAGES["experiences"] = {
     "title": "Experiencias | Explorar la selva con EcoPark Africa",
-    "desc": "Paseos por la selva, descubrimiento de plantas medicinales, observación de aves y fauna, pesca recreativa, experiencias en el dosel, fotografía de naturaleza y bienestar en el bosque en el sur de Camerún.",
+    "desc": "Paseos por la selva, descubrimiento de plantas medicinales, observación de aves y fauna, pesca recreativa, experiencias en el dosel, fotografía de naturaleza y bienestar en el bosque en el centro de Camerún.",
     "sections": [
         {"t": "phero", "img": "hero-experiences", "alt": "Paseo guiado por la selva ecuatorial",
          "h1": "Viva la <em>selva ecuatorial</em>",
@@ -368,15 +368,15 @@ PAGES["research-education"] = {
 }
 
 PAGES["central-africa"] = {
-    "title": "Descubrir África Central | La selva ecuatorial del sur de Camerún",
-    "desc": "El sur de Camerún y el golfo de Guinea: clima ecuatorial, selva tropical densa, lluvias abundantes, ríos y un extraordinario patrimonio botánico y cultural cerca de la frontera con Gabón.",
+    "title": "Descubrir África Central | La selva ecuatorial del centro de Camerún",
+    "desc": "El centro de Camerún y el golfo de Guinea: clima ecuatorial, selva tropical densa, lluvias abundantes, ríos y un extraordinario patrimonio botánico y cultural.",
     "sections": [
-        {"t": "phero", "img": "hero-central-africa", "alt": "Vista aérea de la selva en el sur de Camerún",
+        {"t": "phero", "img": "hero-central-africa", "alt": "Vista aérea de la selva en el centro de Camerún",
          "h1": "En el corazón de la <em>selva ecuatorial</em>",
-         "lead": "El sur de Camerún y la región del golfo de Guinea, donde EcoPark Africa está tomando forma."},
-        {"t": "split", "img": "region-intro", "alt": "Paisaje de selva en el sur de Camerún", "ico": "globe",
-         "eyebrow": "Descubrir África Central", "h2": "El sur de Camerún, cerca de la <em>frontera con Gabón</em>",
-         "body": ["EcoPark Africa se encuentra en el sur de Camerún, cerca de la frontera con Gabón, en la región del golfo de Guinea, en África Central.",
+         "lead": "El centro de Camerún y la región del golfo de Guinea, donde EcoPark Africa está tomando forma."},
+        {"t": "split", "img": "region-intro", "alt": "Paisaje de selva en el centro de Camerún", "ico": "globe",
+         "eyebrow": "Descubrir África Central", "h2": "El corazón verde de <em>Camerún</em>",
+         "body": ["EcoPark Africa se encuentra en el centro de Camerún, en la región del golfo de Guinea, en África Central.",
                   "Es la tierra de la selva ecuatorial: parte del bosque de la cuenca del Congo, la segunda selva tropical más grande del planeta después de la Amazonia."]},
         {"t": "cards", "tone": "alt", "eyebrow": "La región", "h2": "Una tierra moldeada por <em>el bosque y la lluvia</em>", "cols": 4,
          "items": [
@@ -387,15 +387,15 @@ PAGES["central-africa"] = {
              {"ico": "bird", "h": "Fauna y aves", "p": "Los bosques de la cuenca del Congo albergan una notable diversidad de mamíferos, primates y aves."},
              {"ico": "river", "h": "Ríos y paisajes", "p": "Ríos y arroyos serpentean por el bosque y dan forma a sus paisajes."},
              {"ico": "people", "h": "Conocimiento tradicional", "p": "Comunidades con un profundo patrimonio cultural y un gran conocimiento del bosque."},
-             {"ico": "map", "h": "Cerca de Gabón", "p": "Un paisaje forestal transfronterizo compartido con Gabón y el golfo de Guinea."},
+             {"ico": "map", "h": "Bosques del golfo de Guinea", "p": "Parte de los grandes paisajes forestales de la región del golfo de Guinea, en África Central."},
          ]},
         {"t": "split", "img": "region-why", "alt": "Niebla sobre el dosel de la selva", "ico": "drop", "rev": True,
          "eyebrow": "Por qué es importante", "h2": "Uno de los entornos más <em>valiosos</em> de África Central",
          "body": ["La selva ecuatorial alberga una gran parte de las especies vegetales y animales de África Central, muchas de ellas únicas en el mundo.",
                   "Almacena enormes cantidades de carbono, regula las lluvias y el agua de toda la región y sostiene los medios de vida, la alimentación y la medicina de las comunidades que viven en ella.",
                   "Protegerla y, al mismo tiempo, compartirla de forma responsable con los visitantes es la esencia de EcoPark Africa."]},
-        {"t": "map", "tone": "alt", "eyebrow": "Ubicación", "h2": "Sur de Camerún, <em>golfo de Guinea</em>",
-         "title": "Mapa del sur de Camerún y la frontera con Gabón",
+        {"t": "map", "tone": "alt", "eyebrow": "Ubicación", "h2": "Camerún, <em>golfo de Guinea</em>",
+         "title": "Mapa del centro de Camerún",
          "note": "El mapa muestra la región del proyecto. La ubicación exacta de EcoPark Africa se publicará cuando se confirme."},
         {"t": "band", "img": "band", "eyebrow": "Planifique", "h2": "Descubra África Central con <em>EcoPark Africa</em>",
          "p": "Registre su interés y le avisaremos cuando abran el retiro de bienestar, el alojamiento y las experiencias.",
@@ -471,7 +471,7 @@ PAGES["partnerships"] = {
 
 PAGES["contact"] = {
     "title": "Contacto | EcoPark Africa",
-    "desc": "Contacte con el equipo de EcoPark Africa, una iniciativa de la Fundación Tsolepou en el sur de Camerún.",
+    "desc": "Contacte con el equipo de EcoPark Africa, una iniciativa de la Fundación Tsolepou en el centro de Camerún.",
     "sections": [
         {"t": "phero", "img": "hero-contact", "alt": "Selva tropical", "small": True,
          "h1": "<em>Contacto</em>", "lead": "¿Tiene preguntas sobre EcoPark Africa? Estaremos encantados de leerle."},
@@ -501,7 +501,7 @@ PAGES["journal"] = {
 
 PAGES["register-interest"] = {
     "title": "Registre su interés | EcoPark Africa",
-    "desc": "EcoPark Africa está en desarrollo. Registre su interés en una futura estancia en el retiro de bienestar en el bosque o en experiencias en la selva del sur de Camerún.",
+    "desc": "EcoPark Africa está en desarrollo. Registre su interés en una futura estancia en el retiro de bienestar en el bosque o en experiencias en la selva del centro de Camerún.",
     "sections": [
         {"t": "phero", "img": "hero-register-interest", "alt": "Concepto de cabaña elevada en la selva", "small": True,
          "h1": "Registre su <em>interés</em>",
@@ -554,7 +554,7 @@ PAGES["privacy"] = {
 # ------------------------------------------------------------------ RETIRO DE BIENESTAR
 PAGES["wellness"] = {
     "title": "Retiro de bienestar en el bosque | Bienestar en plena naturaleza | EcoPark Africa",
-    "desc": "El retiro de bienestar en el bosque de EcoPark Africa: paseos guiados, inmersión en el bosque, meditación, yoga, masajes y tratamientos de spa en la selva ecuatorial del sur de Camerún.",
+    "desc": "El retiro de bienestar en el bosque de EcoPark Africa: paseos guiados, inmersión en el bosque, meditación, yoga, masajes y tratamientos de spa en la selva ecuatorial del centro de Camerún.",
     "sections": [
         {"t": "phero", "img": "hero-wellness", "alt": "Niebla matinal entre los árboles gigantes de la selva",
          "h1": "El retiro de <em>bienestar</em> en el bosque",

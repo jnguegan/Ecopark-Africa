@@ -27,7 +27,7 @@ UI = {
         "contact": "Contact", "journal": "Development Journal", "register-interest": "Register Your Interest",
         "legal": "Legal notice", "privacy": "Privacy", "thank-you": "Thank you",
     },
-    "footer_about": "An ecotourism, rainforest conservation and sustainable development initiative in southern Cameroon, near the border with Gabon.",
+    "footer_about": "An ecotourism, rainforest conservation and sustainable development initiative in central Cameroon.",
     "footer_explore": "Explore",
     "footer_project": "The project",
     "footer_statement": "EcoPark Africa is an initiative of the Tsolepou Foundation, officially established in Cameroon.",
@@ -115,15 +115,15 @@ PAGES = {}
 
 # ------------------------------------------------------------------ HOME
 PAGES["home"] = {
-    "title": "EcoPark Africa | Rainforest ecotourism in southern Cameroon",
-    "desc": "EcoPark Africa: where nature meets adventure in the green heart of Central Africa. An initiative of the Tsolepou Foundation: sustainable rainforest accommodation, medicinal plant discovery, wildlife conservation and research in the equatorial rainforest of southern Cameroon.",
+    "title": "EcoPark Africa | Rainforest ecotourism in central Cameroon",
+    "desc": "EcoPark Africa: where nature meets adventure in the green heart of Central Africa. An initiative of the Tsolepou Foundation: sustainable rainforest accommodation, medicinal plant discovery, wildlife conservation and research in the equatorial rainforest of central Cameroon.",
     "sections": [
         {"t": "hero", "img": "hero-home", "alt": "Equatorial rainforest in morning mist with an elevated wooden cabin",
-         "eyebrow": "Tsolepou Foundation · Southern Cameroon",
+         "eyebrow": "Tsolepou Foundation · Cameroon",
          "h1": "EcoPark Africa", "slogan": "Where Nature Meets Adventure.",
          "tag": "Discover the wonders of the equatorial rainforest.",
          "ctas": [("Discover EcoPark Africa", "@about"), ("Discover the Wellness Retreat", "@wellness")],
-         "meta": "<b>Southern Cameroon</b>Gulf of Guinea · Central Africa"},
+         "meta": "<b>Cameroon</b>Gulf of Guinea · Central Africa"},
         {"t": "split", "tone": "dark", "img": "wellness-feature", "ico": "spa", "rev": True,
          "eyebrow": "The Forest Wellness Retreat", "h2": "Reconnect. Restore. <em>Revitalise.</em>",
          "body": ["Step away from everyday life and into the rhythm of the rainforest. The Forest Wellness Retreat is the heart of EcoPark Africa: a place to reconnect with nature and leave with new energy.",
@@ -133,7 +133,7 @@ PAGES["home"] = {
         {"t": "split", "img": "home-intro", "alt": "Giant trees of the equatorial rainforest", "ico": "tree",
          "eyebrow": "A new destination is taking shape",
          "h2": "Deep within the <em>equatorial rainforest</em>",
-         "body": ["Deep within the equatorial rainforest of southern Cameroon, in the Gulf of Guinea region, a new destination is taking shape.",
+         "body": ["Deep within the equatorial rainforest of central Cameroon, in the Gulf of Guinea region, a new destination is taking shape.",
                   "EcoPark Africa invites you to discover the extraordinary natural heritage of Central Africa, where towering trees, diverse wildlife, medicinal plants and breathtaking forest landscapes come together.",
                   "Experience a different way of travelling. Stay among the trees, explore the rainforest, discover centuries of traditional botanical knowledge and reconnect with the natural world.",
                   "EcoPark Africa is an initiative of the Tsolepou Foundation, bringing together sustainable tourism, environmental conservation, education and community development."],
@@ -167,14 +167,14 @@ PAGES["home"] = {
 # ------------------------------------------------------------------ ABOUT
 PAGES["about"] = {
     "title": "About EcoPark Africa | A new destination in Central Africa",
-    "desc": "EcoPark Africa is an ecological tourism and conservation project in the equatorial rainforest of southern Cameroon, near the border with Gabon. Our vision, mission and values.",
+    "desc": "EcoPark Africa is an ecological tourism and conservation project in the equatorial rainforest of central Cameroon. Our vision, mission and values.",
     "sections": [
-        {"t": "phero", "img": "hero-about", "alt": "Rainforest canopy in southern Cameroon",
+        {"t": "phero", "img": "hero-about", "alt": "Rainforest canopy in central Cameroon",
          "h1": "A New Destination in the Heart of <em>Central Africa</em>",
-         "lead": "An ecological tourism and conservation project in the equatorial rainforest of southern Cameroon, near the border with Gabon."},
+         "lead": "An ecological tourism and conservation project in the equatorial rainforest of central Cameroon."},
         {"t": "split", "img": "about-intro", "alt": "Rainforest path among giant trees", "ico": "compass",
          "eyebrow": "About EcoPark Africa", "h2": "Tourism that <em>respects</em> the forest",
-         "body": ["EcoPark Africa is an ambitious ecological tourism and conservation project situated in the equatorial rainforest of southern Cameroon, near the border with Gabon.",
+         "body": ["EcoPark Africa is an ambitious ecological tourism and conservation project situated in the equatorial rainforest of central Cameroon.",
                   "The project seeks to establish a harmonious relationship between tourism, environmental protection, scientific discovery and sustainable community development.",
                   "Rather than transforming the rainforest into a conventional tourist resort, EcoPark Africa aims to develop experiences that respect the forest's natural environment and allow visitors to appreciate its extraordinary ecological richness."]},
         {"t": "cards", "tone": "alt", "cols": 2, "eyebrow": "Why we exist", "h2": "Vision and mission",
@@ -185,7 +185,7 @@ PAGES["about"] = {
         {"t": "checks", "eyebrow": "What guides us", "h2": "Our values", "cols": 3, "tone": "alt",
          "items": ["Environmental responsibility", "Biodiversity conservation", "Respect for traditional knowledge",
                    "Sustainable development", "Education and discovery", "Community participation", "Authenticity"]},
-        {"t": "split", "id": "communities", "img": "about-community", "alt": "Community members in southern Cameroon", "ico": "people", "rev": True,
+        {"t": "split", "id": "communities", "img": "about-community", "alt": "Community members in central Cameroon", "ico": "people", "rev": True,
          "eyebrow": "Local communities and cultural heritage", "h2": "Growing Together with Our <em>Communities</em>",
          "body": ["EcoPark Africa aims to contribute positively to surrounding communities through responsible tourism, employment, education and the preservation of traditional knowledge.",
                   "The project will encourage meaningful community participation in the development and preservation of the rainforest destination."]},
@@ -202,7 +202,7 @@ PAGES["about"] = {
 # ------------------------------------------------------------------ FOREST RETREAT
 PAGES["stay"] = {
     "title": "Stay at EcoPark Africa | Elevated cabins and treehouses in the rainforest",
-    "desc": "Sleep among the giants: proposed elevated wooden cabins, treehouses and forest lodges in the equatorial rainforest of southern Cameroon. Register your interest.",
+    "desc": "Sleep among the giants: proposed elevated wooden cabins, treehouses and forest lodges in the equatorial rainforest of central Cameroon. Register your interest.",
     "sections": [
         {"t": "phero", "img": "hero-stay", "impression": True, "alt": "Concept of an elevated wooden cabin in the rainforest",
          "h1": "Sleep Among the <em>Giants</em>",
@@ -248,7 +248,7 @@ PAGES["stay"] = {
 # ------------------------------------------------------------------ EXPERIENCES
 PAGES["experiences"] = {
     "title": "Experiences | Rainforest exploration at EcoPark Africa",
-    "desc": "Rainforest walks, medicinal plant discovery, birdwatching, wildlife observation, recreational fishing, canopy experiences, nature photography and forest wellness in southern Cameroon.",
+    "desc": "Rainforest walks, medicinal plant discovery, birdwatching, wildlife observation, recreational fishing, canopy experiences, nature photography and forest wellness in central Cameroon.",
     "sections": [
         {"t": "phero", "img": "hero-experiences", "alt": "Guided walk through the equatorial rainforest",
          "h1": "Experience the <em>Equatorial Rainforest</em>",
@@ -377,15 +377,15 @@ PAGES["research-education"] = {
 
 # ------------------------------------------------------------------ DISCOVER CENTRAL AFRICA
 PAGES["central-africa"] = {
-    "title": "Discover Central Africa | The equatorial rainforest of southern Cameroon",
-    "desc": "Southern Cameroon and the Gulf of Guinea region: an equatorial climate, dense tropical rainforest, abundant rainfall, rivers and an extraordinary botanical and cultural heritage near the border with Gabon.",
+    "title": "Discover Central Africa | The equatorial rainforest of central Cameroon",
+    "desc": "Central Cameroon and the Gulf of Guinea region: an equatorial climate, dense tropical rainforest, abundant rainfall, rivers and an extraordinary botanical and cultural heritage.",
     "sections": [
-        {"t": "phero", "img": "hero-central-africa", "alt": "Aerial view of the rainforest in southern Cameroon",
+        {"t": "phero", "img": "hero-central-africa", "alt": "Aerial view of the rainforest in central Cameroon",
          "h1": "In the Heart of the <em>Equatorial Rainforest</em>",
-         "lead": "Southern Cameroon and the wider Gulf of Guinea region, where EcoPark Africa is taking shape."},
-        {"t": "split", "img": "region-intro", "alt": "Rainforest landscape in southern Cameroon", "ico": "globe",
-         "eyebrow": "Discover Central Africa", "h2": "Southern Cameroon, near the <em>border with Gabon</em>",
-         "body": ["EcoPark Africa lies in southern Cameroon, close to the border with Gabon, in the Gulf of Guinea region of Central Africa.",
+         "lead": "Central Cameroon and the wider Gulf of Guinea region, where EcoPark Africa is taking shape."},
+        {"t": "split", "img": "region-intro", "alt": "Rainforest landscape in central Cameroon", "ico": "globe",
+         "eyebrow": "Discover Central Africa", "h2": "The green heart of <em>Cameroon</em>",
+         "body": ["EcoPark Africa lies in central Cameroon, in the Gulf of Guinea region of Central Africa.",
                   "This is the land of the equatorial rainforest: part of the Congo Basin forest, the second-largest tropical rainforest on Earth after the Amazon."]},
         {"t": "cards", "tone": "alt", "eyebrow": "The region", "h2": "A land shaped by <em>forest and rain</em>", "cols": 4,
          "items": [
@@ -396,15 +396,15 @@ PAGES["central-africa"] = {
              {"ico": "bird", "h": "Wildlife and birdlife", "p": "The Congo Basin forests are home to a remarkable diversity of mammals, primates and birds."},
              {"ico": "river", "h": "Rivers and landscapes", "p": "Rivers and streams wind through the forest, shaping its landscapes."},
              {"ico": "people", "h": "Traditional knowledge", "p": "Communities with deep cultural heritage and knowledge of the forest."},
-             {"ico": "map", "h": "Close to Gabon", "p": "A cross-border forest landscape shared with Gabon and the wider Gulf of Guinea."},
+             {"ico": "map", "h": "Gulf of Guinea forests", "p": "Part of the great forest landscapes of the Gulf of Guinea region of Central Africa."},
          ]},
         {"t": "split", "img": "region-why", "alt": "Mist over the rainforest canopy", "ico": "drop", "rev": True,
          "eyebrow": "Why it matters", "h2": "One of Central Africa's most <em>valuable</em> environments",
          "body": ["The equatorial rainforest is home to a large share of Central Africa's plant and animal species, many found nowhere else.",
                   "It stores vast amounts of carbon, regulates rainfall and water across the region, and sustains the livelihoods, food and medicine of the communities who live there.",
                   "Protecting it while sharing it responsibly with visitors is at the heart of EcoPark Africa."]},
-        {"t": "map", "tone": "alt", "eyebrow": "Location", "h2": "Southern Cameroon, <em>Gulf of Guinea</em>",
-         "title": "Map of southern Cameroon and the border with Gabon",
+        {"t": "map", "tone": "alt", "eyebrow": "Location", "h2": "Cameroon, <em>Gulf of Guinea</em>",
+         "title": "Map of central Cameroon",
          "note": "The map shows the region of the project. The precise location of EcoPark Africa will be published once confirmed."},
         {"t": "band", "img": "band", "eyebrow": "Plan ahead", "h2": "Discover Central Africa with <em>EcoPark Africa</em>",
          "p": "Register your interest and we will let you know when the Wellness Retreat, the forest lodges and the experiences open.",
@@ -485,7 +485,7 @@ PAGES["partnerships"] = {
 # ------------------------------------------------------------------ CONTACT
 PAGES["contact"] = {
     "title": "Contact | EcoPark Africa",
-    "desc": "Contact the EcoPark Africa team, an initiative of the Tsolepou Foundation in southern Cameroon.",
+    "desc": "Contact the EcoPark Africa team, an initiative of the Tsolepou Foundation in central Cameroon.",
     "sections": [
         {"t": "phero", "img": "hero-contact", "alt": "Rainforest", "small": True,
          "h1": "Contact <em>us</em>", "lead": "Questions about EcoPark Africa? We would be glad to hear from you."},
@@ -517,7 +517,7 @@ PAGES["journal"] = {
 # ------------------------------------------------------------------ REGISTER INTEREST
 PAGES["register-interest"] = {
     "title": "Register Your Interest | EcoPark Africa",
-    "desc": "EcoPark Africa is in development. Register your interest in a future stay, the Forest Wellness Retreat or rainforest experiences in southern Cameroon.",
+    "desc": "EcoPark Africa is in development. Register your interest in a future stay, the Forest Wellness Retreat or rainforest experiences in central Cameroon.",
     "sections": [
         {"t": "phero", "img": "hero-register-interest", "alt": "Elevated cabin concept in the rainforest", "small": True,
          "h1": "Register Your <em>Interest</em>",
@@ -572,7 +572,7 @@ PAGES["privacy"] = {
 # ------------------------------------------------------------------ FOREST WELLNESS RETREAT
 PAGES["wellness"] = {
     "title": "Forest Wellness Retreat | Nature-based wellbeing in the rainforest | EcoPark Africa",
-    "desc": "The Forest Wellness Retreat at EcoPark Africa: guided forest walks, forest immersion, meditation, yoga, massage and spa therapies in the equatorial rainforest of southern Cameroon.",
+    "desc": "The Forest Wellness Retreat at EcoPark Africa: guided forest walks, forest immersion, meditation, yoga, massage and spa therapies in the equatorial rainforest of central Cameroon.",
     "sections": [
         {"t": "phero", "img": "hero-wellness", "alt": "Morning mist among the giant trees of the rainforest",
          "h1": "The Forest <em>Wellness</em> Retreat",

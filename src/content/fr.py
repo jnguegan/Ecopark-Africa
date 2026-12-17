@@ -26,7 +26,7 @@ UI = {
         "contact": "Contact", "journal": "Journal du projet", "register-interest": "Manifester votre intérêt",
         "legal": "Mentions légales", "privacy": "Confidentialité", "thank-you": "Merci",
     },
-    "footer_about": "Une initiative d’écotourisme, de conservation de la forêt tropicale et de développement durable dans le sud du Cameroun, près de la frontière avec le Gabon.",
+    "footer_about": "Une initiative d’écotourisme, de conservation de la forêt tropicale et de développement durable dans le centre du Cameroun.",
     "footer_explore": "Explorer",
     "footer_project": "Le projet",
     "footer_statement": "EcoPark Africa est une initiative de la Fondation Tsolepou, officiellement établie au Cameroun.",
@@ -113,15 +113,15 @@ UI = {
 PAGES = {}
 
 PAGES["home"] = {
-    "title": "EcoPark Africa | Écotourisme en forêt tropicale au sud du Cameroun",
-    "desc": "EcoPark Africa : là où la nature rencontre l’aventure, au cœur vert de l’Afrique centrale. Une initiative de la Fondation Tsolepou : hébergement durable en forêt, découverte des plantes médicinales, conservation de la faune et recherche dans la forêt équatoriale du sud du Cameroun.",
+    "title": "EcoPark Africa | Écotourisme en forêt tropicale au centre du Cameroun",
+    "desc": "EcoPark Africa : là où la nature rencontre l’aventure, au cœur vert de l’Afrique centrale. Une initiative de la Fondation Tsolepou : hébergement durable en forêt, découverte des plantes médicinales, conservation de la faune et recherche dans la forêt équatoriale du centre du Cameroun.",
     "sections": [
         {"t": "hero", "img": "hero-home", "alt": "Forêt équatoriale dans la brume du matin avec une cabane en bois surélevée",
-         "eyebrow": "Fondation Tsolepou · Sud du Cameroun",
+         "eyebrow": "Fondation Tsolepou · Cameroun",
          "h1": "EcoPark Africa", "slogan": "Là où la nature rencontre l’aventure.",
          "tag": "Découvrez les merveilles de la forêt équatoriale.",
          "ctas": [("Découvrir EcoPark Africa", "@about"), ("Découvrir la retraite bien-être", "@wellness")],
-         "meta": "<b>Sud du Cameroun</b>Golfe de Guinée · Afrique centrale"},
+         "meta": "<b>Cameroun</b>Golfe de Guinée · Afrique centrale"},
         {"t": "split", "tone": "dark", "img": "wellness-feature", "ico": "spa", "rev": True,
          "eyebrow": "La retraite bien-être en forêt", "h2": "Se reconnecter. Se ressourcer. <em>Se revitaliser.</em>",
          "body": ["Quittez le quotidien et entrez dans le rythme de la forêt tropicale. La retraite bien-être en forêt est le cœur d’EcoPark Africa : un lieu pour renouer avec la nature et repartir plein d’une énergie nouvelle.",
@@ -131,7 +131,7 @@ PAGES["home"] = {
         {"t": "split", "img": "home-intro", "alt": "Arbres géants de la forêt équatoriale", "ico": "tree",
          "eyebrow": "Une nouvelle destination prend forme",
          "h2": "Au plus profond de la <em>forêt équatoriale</em>",
-         "body": ["Au plus profond de la forêt équatoriale du sud du Cameroun, dans la région du golfe de Guinée, une nouvelle destination prend forme.",
+         "body": ["Au plus profond de la forêt équatoriale du centre du Cameroun, dans la région du golfe de Guinée, une nouvelle destination prend forme.",
                   "EcoPark Africa vous invite à découvrir l’extraordinaire patrimoine naturel de l’Afrique centrale, où se rencontrent arbres gigantesques, faune diversifiée, plantes médicinales et paysages forestiers à couper le souffle.",
                   "Vivez une autre façon de voyager. Séjournez parmi les arbres, explorez la forêt tropicale, découvrez des siècles de savoirs botaniques traditionnels et renouez avec la nature.",
                   "EcoPark Africa est une initiative de la Fondation Tsolepou, qui réunit tourisme durable, conservation de l’environnement, éducation et développement communautaire."],
@@ -164,14 +164,14 @@ PAGES["home"] = {
 
 PAGES["about"] = {
     "title": "À propos d’EcoPark Africa | Une nouvelle destination en Afrique centrale",
-    "desc": "EcoPark Africa est un projet d’écotourisme et de conservation dans la forêt équatoriale du sud du Cameroun, près de la frontière avec le Gabon. Notre vision, notre mission et nos valeurs.",
+    "desc": "EcoPark Africa est un projet d’écotourisme et de conservation dans la forêt équatoriale du centre du Cameroun. Notre vision, notre mission et nos valeurs.",
     "sections": [
-        {"t": "phero", "img": "hero-about", "alt": "Canopée de la forêt tropicale au sud du Cameroun",
+        {"t": "phero", "img": "hero-about", "alt": "Canopée de la forêt tropicale au centre du Cameroun",
          "h1": "Une nouvelle destination au cœur de <em>l’Afrique centrale</em>",
-         "lead": "Un projet d’écotourisme et de conservation dans la forêt équatoriale du sud du Cameroun, près de la frontière avec le Gabon."},
+         "lead": "Un projet d’écotourisme et de conservation dans la forêt équatoriale du centre du Cameroun."},
         {"t": "split", "img": "about-intro", "alt": "Sentier forestier parmi des arbres géants", "ico": "compass",
          "eyebrow": "À propos d’EcoPark Africa", "h2": "Un tourisme qui <em>respecte</em> la forêt",
-         "body": ["EcoPark Africa est un ambitieux projet d’écotourisme et de conservation situé dans la forêt équatoriale du sud du Cameroun, près de la frontière avec le Gabon.",
+         "body": ["EcoPark Africa est un ambitieux projet d’écotourisme et de conservation situé dans la forêt équatoriale du centre du Cameroun.",
                   "Le projet vise à établir une relation harmonieuse entre tourisme, protection de l’environnement, découverte scientifique et développement communautaire durable.",
                   "Plutôt que de transformer la forêt en complexe touristique classique, EcoPark Africa souhaite développer des expériences qui respectent son environnement naturel et permettent aux visiteurs d’en apprécier l’extraordinaire richesse écologique."]},
         {"t": "cards", "tone": "alt", "cols": 2, "eyebrow": "Notre raison d’être", "h2": "Vision et mission",
@@ -182,7 +182,7 @@ PAGES["about"] = {
         {"t": "checks", "eyebrow": "Ce qui nous guide", "h2": "Nos valeurs", "cols": 3, "tone": "alt",
          "items": ["Responsabilité environnementale", "Conservation de la biodiversité", "Respect des savoirs traditionnels",
                    "Développement durable", "Éducation et découverte", "Participation communautaire", "Authenticité"]},
-        {"t": "split", "id": "communities", "img": "about-community", "alt": "Membres de la communauté au sud du Cameroun", "ico": "people", "rev": True,
+        {"t": "split", "id": "communities", "img": "about-community", "alt": "Membres de la communauté au centre du Cameroun", "ico": "people", "rev": True,
          "eyebrow": "Communautés locales et patrimoine culturel", "h2": "Grandir ensemble avec nos <em>communautés</em>",
          "body": ["EcoPark Africa entend contribuer positivement à la vie des communautés environnantes grâce au tourisme responsable, à l’emploi, à l’éducation et à la préservation des savoirs traditionnels.",
                   "Le projet encouragera une véritable participation des communautés au développement et à la préservation de cette destination forestière."]},
@@ -198,7 +198,7 @@ PAGES["about"] = {
 
 PAGES["stay"] = {
     "title": "Séjourner à EcoPark Africa | Cabanes surélevées et maisons dans les arbres",
-    "desc": "Dormir parmi les géants : cabanes en bois surélevées, maisons dans les arbres et lodges forestiers en projet dans la forêt équatoriale du sud du Cameroun. Manifestez votre intérêt.",
+    "desc": "Dormir parmi les géants : cabanes en bois surélevées, maisons dans les arbres et lodges forestiers en projet dans la forêt équatoriale du centre du Cameroun. Manifestez votre intérêt.",
     "sections": [
         {"t": "phero", "img": "hero-stay", "impression": True, "alt": "Concept de cabane en bois surélevée dans la forêt tropicale",
          "h1": "Dormir parmi les <em>géants</em>",
@@ -243,7 +243,7 @@ PAGES["stay"] = {
 
 PAGES["experiences"] = {
     "title": "Expériences | Explorer la forêt tropicale avec EcoPark Africa",
-    "desc": "Randonnées en forêt, découverte des plantes médicinales, ornithologie, observation de la faune, pêche de loisir, canopée, photographie nature et bien-être en forêt au sud du Cameroun.",
+    "desc": "Randonnées en forêt, découverte des plantes médicinales, ornithologie, observation de la faune, pêche de loisir, canopée, photographie nature et bien-être en forêt au centre du Cameroun.",
     "sections": [
         {"t": "phero", "img": "hero-experiences", "alt": "Randonnée guidée dans la forêt équatoriale",
          "h1": "Vivre la <em>forêt équatoriale</em>",
@@ -368,15 +368,15 @@ PAGES["research-education"] = {
 }
 
 PAGES["central-africa"] = {
-    "title": "Découvrir l’Afrique centrale | La forêt équatoriale du sud du Cameroun",
-    "desc": "Le sud du Cameroun et le golfe de Guinée : climat équatorial, forêt tropicale dense, pluies abondantes, rivières et un patrimoine botanique et culturel exceptionnel près de la frontière avec le Gabon.",
+    "title": "Découvrir l’Afrique centrale | La forêt équatoriale du centre du Cameroun",
+    "desc": "Le centre du Cameroun et le golfe de Guinée : climat équatorial, forêt tropicale dense, pluies abondantes, rivières et un patrimoine botanique et culturel exceptionnel.",
     "sections": [
-        {"t": "phero", "img": "hero-central-africa", "alt": "Vue aérienne de la forêt au sud du Cameroun",
+        {"t": "phero", "img": "hero-central-africa", "alt": "Vue aérienne de la forêt au centre du Cameroun",
          "h1": "Au cœur de la <em>forêt équatoriale</em>",
-         "lead": "Le sud du Cameroun et la région du golfe de Guinée, où EcoPark Africa prend forme."},
-        {"t": "split", "img": "region-intro", "alt": "Paysage forestier du sud du Cameroun", "ico": "globe",
-         "eyebrow": "Découvrir l’Afrique centrale", "h2": "Le sud du Cameroun, près de la <em>frontière avec le Gabon</em>",
-         "body": ["EcoPark Africa se situe dans le sud du Cameroun, près de la frontière avec le Gabon, dans la région du golfe de Guinée en Afrique centrale.",
+         "lead": "Le centre du Cameroun et la région du golfe de Guinée, où EcoPark Africa prend forme."},
+        {"t": "split", "img": "region-intro", "alt": "Paysage forestier du centre du Cameroun", "ico": "globe",
+         "eyebrow": "Découvrir l’Afrique centrale", "h2": "Le cœur vert du <em>Cameroun</em>",
+         "body": ["EcoPark Africa se situe dans le centre du Cameroun, dans la région du golfe de Guinée en Afrique centrale.",
                   "C’est le pays de la forêt équatoriale : une partie de la forêt du bassin du Congo, la deuxième plus grande forêt tropicale du monde après l’Amazonie."]},
         {"t": "cards", "tone": "alt", "eyebrow": "La région", "h2": "Une terre façonnée par <em>la forêt et la pluie</em>", "cols": 4,
          "items": [
@@ -387,15 +387,15 @@ PAGES["central-africa"] = {
              {"ico": "bird", "h": "Faune et oiseaux", "p": "Les forêts du bassin du Congo abritent une remarquable diversité de mammifères, de primates et d’oiseaux."},
              {"ico": "river", "h": "Rivières et paysages", "p": "Rivières et ruisseaux serpentent à travers la forêt et façonnent ses paysages."},
              {"ico": "people", "h": "Savoirs traditionnels", "p": "Des communautés au riche patrimoine culturel et à la connaissance profonde de la forêt."},
-             {"ico": "map", "h": "Proche du Gabon", "p": "Un paysage forestier transfrontalier partagé avec le Gabon et le golfe de Guinée."},
+             {"ico": "map", "h": "Forêts du golfe de Guinée", "p": "Une partie des grands paysages forestiers de la région du golfe de Guinée, en Afrique centrale."},
          ]},
         {"t": "split", "img": "region-why", "alt": "Brume sur la canopée", "ico": "drop", "rev": True,
          "eyebrow": "Pourquoi c’est essentiel", "h2": "L’un des milieux les plus <em>précieux</em> d’Afrique centrale",
          "body": ["La forêt équatoriale abrite une grande part des espèces végétales et animales d’Afrique centrale, dont beaucoup n’existent nulle part ailleurs.",
                   "Elle stocke d’immenses quantités de carbone, régule les pluies et l’eau dans toute la région, et assure les moyens de subsistance, l’alimentation et les remèdes des communautés qui y vivent.",
                   "La protéger tout en la faisant découvrir de manière responsable est au cœur d’EcoPark Africa."]},
-        {"t": "map", "tone": "alt", "eyebrow": "Localisation", "h2": "Sud du Cameroun, <em>golfe de Guinée</em>",
-         "title": "Carte du sud du Cameroun et de la frontière avec le Gabon",
+        {"t": "map", "tone": "alt", "eyebrow": "Localisation", "h2": "Cameroun, <em>golfe de Guinée</em>",
+         "title": "Carte du centre du Cameroun",
          "note": "La carte montre la région du projet. L’emplacement précis d’EcoPark Africa sera publié une fois confirmé."},
         {"t": "band", "img": "band", "eyebrow": "Anticipez", "h2": "Découvrez l’Afrique centrale avec <em>EcoPark Africa</em>",
          "p": "Manifestez votre intérêt et nous vous préviendrons de l’ouverture de la retraite bien-être, des hébergements et des expériences.",
@@ -471,7 +471,7 @@ PAGES["partnerships"] = {
 
 PAGES["contact"] = {
     "title": "Contact | EcoPark Africa",
-    "desc": "Contactez l’équipe d’EcoPark Africa, une initiative de la Fondation Tsolepou au sud du Cameroun.",
+    "desc": "Contactez l’équipe d’EcoPark Africa, une initiative de la Fondation Tsolepou au centre du Cameroun.",
     "sections": [
         {"t": "phero", "img": "hero-contact", "alt": "Forêt tropicale", "small": True,
          "h1": "Nous <em>contacter</em>", "lead": "Une question sur EcoPark Africa ? Nous serons heureux de vous lire."},
@@ -501,7 +501,7 @@ PAGES["journal"] = {
 
 PAGES["register-interest"] = {
     "title": "Manifester votre intérêt | EcoPark Africa",
-    "desc": "EcoPark Africa est en développement. Manifestez votre intérêt pour un futur séjour, la retraite bien-être en forêt ou des expériences en forêt tropicale au sud du Cameroun.",
+    "desc": "EcoPark Africa est en développement. Manifestez votre intérêt pour un futur séjour, la retraite bien-être en forêt ou des expériences en forêt tropicale au centre du Cameroun.",
     "sections": [
         {"t": "phero", "img": "hero-register-interest", "alt": "Concept de cabane surélevée en forêt", "small": True,
          "h1": "Manifester votre <em>intérêt</em>",
@@ -554,7 +554,7 @@ PAGES["privacy"] = {
 # ------------------------------------------------------------------ RETRAITE BIEN-ÊTRE
 PAGES["wellness"] = {
     "title": "Retraite bien-être en forêt | Le bien-être au cœur de la nature | EcoPark Africa",
-    "desc": "La retraite bien-être en forêt d’EcoPark Africa : marches guidées, immersion en forêt, méditation, yoga, massages et soins spa dans la forêt équatoriale du sud du Cameroun.",
+    "desc": "La retraite bien-être en forêt d’EcoPark Africa : marches guidées, immersion en forêt, méditation, yoga, massages et soins spa dans la forêt équatoriale du centre du Cameroun.",
     "sections": [
         {"t": "phero", "img": "hero-wellness", "alt": "Brume matinale parmi les arbres géants de la forêt",
          "h1": "La retraite <em>bien-être</em> en forêt",

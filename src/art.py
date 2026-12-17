@@ -118,7 +118,7 @@ def forest_svg(seed=7):
 
 def logo_emblem_svg():
     """Final EcoPark Africa emblem: Africa as a window onto the misty rainforest,
-    gold dot on the project site in southern Cameroon, inside a gold-ringed circle."""
+    gold dot on the project site in Cameroon, inside a gold-ringed circle."""
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), "africa.json")))
     A, (sx, sy) = d["d"], d["site"]

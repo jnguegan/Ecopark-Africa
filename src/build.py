@@ -239,8 +239,8 @@ def r_fband(lang, s, ui, ctx):
 
 
 def r_map(lang, s, ui, ctx):
-    # Southern Cameroon / Gabon border region. Replace bbox with the exact site once confirmed.
-    src = "https://www.openstreetmap.org/export/embed.html?bbox=9.6%2C1.4%2C14.6%2C4.0&amp;layer=mapnik"
+    # Central Cameroon. Replace bbox with the exact site once confirmed.
+    src = "https://www.openstreetmap.org/export/embed.html?bbox=9.5%2C2.6%2C14.5%2C5.6&amp;layer=mapnik"
     return (f'<section class="{sec_class(s)}"><div class="wrap">{head(s)}'
             f'<div class="map rv"><iframe src="{src}" title="{E(s["title"])}" loading="lazy"></iframe></div>'
             f'<p class="map-note">{E(s["note"])}</p></div></section>')
