@@ -214,9 +214,9 @@
   "src": "/assets/gallery/elevated-frame.jpg",
   "category": "development",
   "caption": {
-   "en": "Raising the timber frame of the park’s main cabin",
-   "fr": "Montage de la charpente de la cabane principale du parc",
-   "es": "Montaje de la estructura de madera de la cabaña principal del parque"
+   "en": "The timber frame of the park’s main cabin",
+   "fr": "La charpente de la cabane principale du parc",
+   "es": "La estructura de madera de la cabaña principal del parque"
   }
  },
  {
@@ -224,9 +224,9 @@
   "poster": "/assets/gallery/building-the-frame-poster.jpg",
   "category": "development",
   "caption": {
-   "en": "The team at work on the main cabin",
-   "fr": "L’équipe au travail sur la cabane principale",
-   "es": "El equipo trabajando en la cabaña principal"
+   "en": "Building the frame of the main cabin",
+   "fr": "Montage de la charpente de la cabane principale",
+   "es": "Montaje de la estructura de la cabaña principal"
   }
  },
  {
