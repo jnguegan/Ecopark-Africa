@@ -388,3 +388,6 @@ dialog.profile::backdrop{background:rgba(10,32,22,.7)}
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .rv{opacity:1;transform:none}
 }
+
+.phero .hero-bg img[src*='hero-stay']{object-position:50% 42%}
+.hero-note{position:absolute;right:18px;bottom:16px;z-index:3;background:rgba(16,59,40,.78);color:var(--ivory);font:600 10.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:8px 11px;border-radius:999px;border:1px solid rgba(197,160,89,.6)}

@@ -12,6 +12,7 @@ UI = {
     "discover": "Découvrir",
     "all": "Tout",
     "concept": "Concept · projet",
+    "impression": "Vue d’artiste",
     "journal_all": "Lire tout le journal",
     "slogan": "Là où la nature rencontre l’aventure, au cœur vert de l’Afrique centrale.",
     "motto": "Découvrir. Vivre. Comprendre. Préserver.",
@@ -199,7 +200,7 @@ PAGES["stay"] = {
     "title": "Séjourner à EcoPark Africa | Cabanes surélevées et maisons dans les arbres",
     "desc": "Dormir parmi les géants : cabanes en bois surélevées, maisons dans les arbres et lodges forestiers en projet dans la forêt équatoriale du sud du Cameroun. Manifestez votre intérêt.",
     "sections": [
-        {"t": "phero", "img": "hero-stay", "alt": "Concept de cabane en bois surélevée dans la forêt tropicale",
+        {"t": "phero", "img": "hero-stay", "impression": True, "alt": "Concept de cabane en bois surélevée dans la forêt tropicale",
          "h1": "Dormir parmi les <em>géants</em>",
          "lead": "Séjourner à EcoPark Africa : des cabanes en bois surélevées et des maisons dans les arbres en projet, conçues pour s’intégrer en douceur dans la forêt équatoriale."},
         {"t": "split", "img": "retreat-intro", "alt": "Concept : terrasse de cabane surplombant la forêt", "ico": "cabin", "concept": True,

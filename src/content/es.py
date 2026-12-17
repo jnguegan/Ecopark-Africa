@@ -12,6 +12,7 @@ UI = {
     "discover": "Descubrir",
     "all": "Todo",
     "concept": "Concepto · proyecto",
+    "impression": "Recreación artística",
     "journal_all": "Leer todo el diario",
     "slogan": "Donde la naturaleza se encuentra con la aventura, en el corazón verde de África Central.",
     "motto": "Descubrir. Vivir. Comprender. Preservar.",
@@ -199,7 +200,7 @@ PAGES["stay"] = {
     "title": "Alojamiento en EcoPark Africa | Cabañas elevadas y casas en los árboles",
     "desc": "Dormir entre gigantes: cabañas de madera elevadas, casas en los árboles y lodges forestales proyectados en la selva ecuatorial del sur de Camerún. Registre su interés.",
     "sections": [
-        {"t": "phero", "img": "hero-stay", "alt": "Concepto de cabaña de madera elevada en la selva",
+        {"t": "phero", "img": "hero-stay", "impression": True, "alt": "Concepto de cabaña de madera elevada en la selva",
          "h1": "Dormir entre <em>gigantes</em>",
          "lead": "Alojamiento en EcoPark Africa: cabañas de madera elevadas y casas en los árboles proyectadas para integrarse con delicadeza en la selva ecuatorial."},
         {"t": "split", "img": "retreat-intro", "alt": "Concepto: terraza de cabaña con vistas a la selva", "ico": "cabin", "concept": True,

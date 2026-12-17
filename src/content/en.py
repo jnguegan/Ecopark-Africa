@@ -13,6 +13,7 @@ UI = {
     "discover": "Discover",
     "all": "All",
     "concept": "Concept · proposed",
+    "impression": "Artist's impression",
     "journal_all": "Read the full journal",
     "slogan": "Where nature meets adventure in the green heart of Central Africa.",
     "motto": "Discover. Experience. Understand. Preserve.",
@@ -203,7 +204,7 @@ PAGES["stay"] = {
     "title": "Stay at EcoPark Africa | Elevated cabins and treehouses in the rainforest",
     "desc": "Sleep among the giants: proposed elevated wooden cabins, treehouses and forest lodges in the equatorial rainforest of southern Cameroon. Register your interest.",
     "sections": [
-        {"t": "phero", "img": "hero-stay", "alt": "Concept of an elevated wooden cabin in the rainforest",
+        {"t": "phero", "img": "hero-stay", "impression": True, "alt": "Concept of an elevated wooden cabin in the rainforest",
          "h1": "Sleep Among the <em>Giants</em>",
          "lead": "Stay at EcoPark Africa: proposed elevated wooden cabins and treehouses, designed to sit lightly within the equatorial rainforest."},
         {"t": "split", "img": "retreat-intro", "alt": "Concept: cabin terrace overlooking the rainforest", "ico": "cabin", "concept": True,

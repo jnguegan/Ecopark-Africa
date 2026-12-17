@@ -153,8 +153,9 @@ def r_phero(lang, s, ui, ctx):
     crumbs = f'<nav class="crumbs" aria-label="breadcrumb"><a href="{url(lang, "home")}">EcoPark Africa</a><span>/</span><span>{E(ctx["nav"])}</span></nav>'
     lead = f'<p class="lead">{E(s["lead"])}</p>' if s.get("lead") else ""
     small = " small" if s.get("small") else ""
+    note = f'<span class="hero-note">{E(ui["impression"])}</span>' if s.get("impression") else ""
     return (f'<section class="phero{small}">{hero_bg(s.get("img", "hero-" + ctx["key"]), s.get("alt", ""))}'
-            f'<div class="wrap">{crumbs}<h1 class="h1">{s["h1"]}</h1>{lead}</div></section>')
+            f'<div class="wrap">{crumbs}<h1 class="h1">{s["h1"]}</h1>{lead}</div>{note}</section>')
 
 
 def r_split(lang, s, ui, ctx):
