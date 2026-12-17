@@ -19,6 +19,55 @@
   }
  },
  {
+  "video": "/assets/gallery/forest-panorama.mp4",
+  "poster": "/assets/gallery/forest-panorama-poster.jpg",
+  "category": "rainforest",
+  "caption": {
+   "en": "A slow look across the forest, up to the canopy",
+   "fr": "Un regard lent sur la forêt, jusqu’à la canopée",
+   "es": "Una mirada lenta al bosque, hasta el dosel"
+  }
+ },
+ {
+  "video": "/assets/gallery/giant-tree-sunlight.mp4",
+  "poster": "/assets/gallery/giant-tree-sunlight-poster.jpg",
+  "category": "trees",
+  "caption": {
+   "en": "Sunlight around a giant tree",
+   "fr": "La lumière du soleil autour d’un arbre géant",
+   "es": "La luz del sol alrededor de un árbol gigante"
+  }
+ },
+ {
+  "video": "/assets/gallery/stilt-root-tree.mp4",
+  "poster": "/assets/gallery/stilt-root-tree-poster.jpg",
+  "category": "trees",
+  "caption": {
+   "en": "A tree standing on stilt roots",
+   "fr": "Un arbre dressé sur ses racines-échasses",
+   "es": "Un árbol sobre raíces zancudas"
+  }
+ },
+ {
+  "video": "/assets/gallery/tall-trunks.mp4",
+  "poster": "/assets/gallery/tall-trunks-poster.jpg",
+  "category": "rainforest",
+  "caption": {
+   "en": "Tall trunks of the forest",
+   "fr": "Les grands troncs de la forêt",
+   "es": "Los altos troncos del bosque"
+  }
+ },
+ {
+  "src": "/assets/gallery/bananas.jpg",
+  "category": "plants",
+  "caption": {
+   "en": "Freshly cut bananas from the site",
+   "fr": "Des bananes fraîchement coupées sur le site",
+   "es": "Plátanos recién cortados en el terreno"
+  }
+ },
+ {
   "src": "/assets/gallery/giant-tree-looking-up.jpg",
   "category": "trees",
   "caption": {
