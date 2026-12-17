@@ -391,3 +391,4 @@ dialog.profile::backdrop{background:rgba(10,32,22,.7)}
 
 .phero .hero-bg img[src*='hero-stay']{object-position:50% 42%}
 .hero-note{position:absolute;right:18px;bottom:16px;z-index:3;background:rgba(16,59,40,.78);color:var(--ivory);font:600 10.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:8px 11px;border-radius:999px;border:1px solid rgba(197,160,89,.6)}
+.bigfig{margin:0}.bigfig a{display:block;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(16,59,40,.16);cursor:zoom-in}.bigfig img{display:block;width:100%;height:auto}.bigfig figcaption{margin-top:14px;font-size:14px;color:var(--muted,#6b6b5f);text-align:center}

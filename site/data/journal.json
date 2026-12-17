@@ -2,6 +2,24 @@
  {
   "date": "2026-12-17",
   "category": {
+   "en": "New project",
+   "fr": "Nouveau projet",
+   "es": "Nuevo proyecto"
+  },
+  "title": {
+   "en": "Announcing our fish farm project",
+   "fr": "Lancement de notre projet piscicole",
+   "es": "Presentamos nuestro proyecto piscícola"
+  },
+  "body": {
+   "en": "We are planning a small catfish farm on part of the EcoPark Africa land that has not been farmed for several years: eight lined tanks under a light roof, water from a solar-powered borehole, and drain water used to irrigate cacao and new fruit trees.\n\nThe project will produce fresh fish for local markets and create jobs nearby. You can see the site plan on our new Fish Farm Project page.",
+   "fr": "Nous prévoyons une petite ferme de silures sur une partie du terrain d’EcoPark Africa qui n’est plus cultivée depuis plusieurs années : huit bassins bâchés sous une toiture légère, une eau fournie par un forage solaire, et des eaux de vidange pour irriguer les cacaoyers et de nouveaux arbres fruitiers.\n\nLe projet produira du poisson frais pour les marchés locaux et créera des emplois sur place. Le plan du site est présenté sur notre nouvelle page Projet piscicole.",
+   "es": "Estamos planificando una pequeña granja de siluros en una parte del terreno de EcoPark Africa que lleva varios años sin cultivarse: ocho estanques revestidos bajo un techo ligero, agua de un pozo con energía solar y agua de drenaje para regar el cacao y nuevos frutales.\n\nEl proyecto producirá pescado fresco para los mercados locales y creará empleo en la zona. Puede ver el plano en nuestra nueva página Proyecto piscícola."
+  }
+ },
+ {
+  "date": "2026-12-17",
+  "category": {
    "en": "From the field",
    "fr": "Sur le terrain",
    "es": "Desde el terreno"

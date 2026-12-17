@@ -29,12 +29,12 @@ SLUGS = {
     "home": "", "about": "about", "wellness": "wellness-retreat", "stay": "stay", "experiences": "experiences",
     "medicinal-plants": "medicinal-plants", "conservation": "conservation",
     "research-education": "research-education", "central-africa": "discover-central-africa",
-    "gallery": "gallery", "foundation": "our-foundation", "partnerships": "partnerships",
+    "gallery": "gallery", "foundation": "our-foundation", "partnerships": "partnerships", "fish-farm": "fish-farm",
     "contact": "contact", "journal": "development-journal", "register-interest": "register-interest",
     "legal": "legal-notice", "privacy": "privacy", "thank-you": "thank-you",
 }
 MENU = ["home", "about", "wellness", "stay", "experiences", "medicinal-plants", "conservation",
-        "research-education", "central-africa", "gallery", "foundation", "partnerships", "journal", "contact"]
+        "research-education", "central-africa", "gallery", "foundation", "fish-farm", "partnerships", "journal", "contact"]
 QUICK = ["wellness", "stay", "experiences", "foundation"]
 NOINDEX = {"thank-you"}
 
@@ -348,7 +348,15 @@ def r_timeline(lang, s, ui, ctx):
     return f'<section class="{sec_class(s)}"><div class="wrap">{head(s)}<ol class="timeline">{rows}</ol></div></section>'
 
 
-RENDER = {"timeline": r_timeline, "hero": r_hero, "phero": r_phero, "split": r_split, "cards": r_cards, "checks": r_checks,
+def r_figure(lang, s, ui, ctx):
+    src = photo(f'{s["img"]}-{lang}') or photo(f'{s["img"]}-fr')
+    cap = f'<figcaption>{E(s["caption"])}</figcaption>' if s.get("caption") else ""
+    return (f'<section class="{sec_class(s)}"><div class="wrap">{head(s)}<figure class="bigfig rv">'
+            f'<a href="{src}" target="_blank" rel="noopener"><img src="{src}" alt="{E(s.get("alt", ""))}" loading="lazy" decoding="async"></a>'
+            f'{cap}</figure></div></section>')
+
+
+RENDER = {"figure": r_figure, "timeline": r_timeline, "hero": r_hero, "phero": r_phero, "split": r_split, "cards": r_cards, "checks": r_checks,
           "tiles": r_tiles, "statement": r_statement, "notice": r_notice, "band": r_band, "fband": r_fband,
           "map": r_map, "catalogue": r_catalogue, "journal": r_journal, "gallery": r_gallery,
           "form": r_form, "legal": r_legal}
@@ -385,7 +393,7 @@ def header(lang, key, ui):
 
 def footer(lang, key, ui):
     col1 = ["about", "wellness", "stay", "experiences", "medicinal-plants", "conservation", "research-education"]
-    col2 = ["central-africa", "gallery", "journal", "foundation", "partnerships", "contact"]
+    col2 = ["central-africa", "gallery", "journal", "foundation", "fish-farm", "partnerships", "contact"]
     li = lambda ks: "".join(f'<li><a href="{url(lang, k)}">{E(ui["nav"][k])}</a></li>' for k in ks)
     social = ""
     if SOCIAL:
