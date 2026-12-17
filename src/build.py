@@ -352,8 +352,16 @@ def r_figure(lang, s, ui, ctx):
     src = photo(f'{s["img"]}-{lang}') or photo(f'{s["img"]}-fr')
     cap = f'<figcaption>{E(s["caption"])}</figcaption>' if s.get("caption") else ""
     return (f'<section class="{sec_class(s)}"><div class="wrap">{head(s)}<figure class="bigfig rv">'
-            f'<a href="{src}" target="_blank" rel="noopener"><img src="{src}" alt="{E(s.get("alt", ""))}" loading="lazy" decoding="async"></a>'
-            f'{cap}</figure></div></section>')
+            f'<a href="{src}" target="_blank" rel="noopener"><img src="{src}" alt="{E(s.get("alt", ""))}" decoding="async"></a>'
+            f'{cap}</figure>{fig_text(lang, s)}</div></section>')
+
+
+def fig_text(lang, s):
+    if not s.get("body"):
+        return ""
+    h = f'<h2 class="h2">{s["h2b"]}</h2>' if s.get("h2b") else ""
+    ps = "".join(f'<p{" class=\"first\"" if i == 0 else ""}>{rich(lang, x)}</p>' for i, x in enumerate(s["body"]))
+    return f'<div class="fig-text split-text rv">{h}{ps}</div>'
 
 
 RENDER = {"figure": r_figure, "timeline": r_timeline, "hero": r_hero, "phero": r_phero, "split": r_split, "cards": r_cards, "checks": r_checks,
