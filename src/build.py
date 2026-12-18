@@ -513,6 +513,9 @@ def main():
     os.makedirs(os.path.join(OUT, "assets"), exist_ok=True)
     shutil.copy(os.path.join(SRC, "site.css"), os.path.join(OUT, "assets", "site.css"))
     shutil.copy(os.path.join(SRC, "site.js"), os.path.join(OUT, "assets", "site.js"))
+    # private project dashboard (static app; data in Supabase behind login)
+    shutil.rmtree(os.path.join(OUT, "manage"), ignore_errors=True)
+    shutil.copytree(os.path.join(SRC, "manage"), os.path.join(OUT, "manage"))
     with open(os.path.join(OUT, "assets", "forest.svg"), "w") as fh:
         fh.write(art.forest_svg())
     with open(os.path.join(OUT, "assets", "favicon.svg"), "w") as fh:
@@ -560,7 +563,7 @@ def main():
             urls.append(f"<url><loc>{DOMAIN}{url(lang, key)}</loc><lastmod>{today}</lastmod>{alts}</url>")
     write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
           'xmlns:xhtml="http://www.w3.org/1999/xhtml">' + "".join(urls) + "</urlset>\n")
-    write("/robots.txt", f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n")
+    write("/robots.txt", f"User-agent: *\nAllow: /\nDisallow: /manage/\nSitemap: {DOMAIN}/sitemap.xml\n")
     write("/_redirects", "/forest-retreat/*  /stay/  301\n/fr/forest-retreat/*  /fr/stay/  301\n/es/forest-retreat/*  /es/stay/  301\n/fish-farm/*  /sustainable-agriculture/  301\n/fr/fish-farm/*  /fr/sustainable-agriculture/  301\n/es/fish-farm/*  /es/sustainable-agriculture/  301\n/fr/*  /fr/404.html  404\n/es/*  /es/404.html  404\n")
     print(f"built {len(sitemap)} indexable pages in {len(LANGS)} languages")
 

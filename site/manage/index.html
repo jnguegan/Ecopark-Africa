@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>EcoPark Africa · Project dashboard</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="manage.css?v=1">
+</head>
+<body>
+<div id="login" class="login" hidden>
+  <form class="login-card" id="loginForm">
+    <img src="/assets/logo-emblem.svg" alt="" width="64" height="64">
+    <h1>EcoPark Africa</h1>
+    <p class="sub" data-t="login_sub">Project dashboard</p>
+    <label><span data-t="email">Email</span><input type="email" name="email" required autocomplete="username"></label>
+    <label><span data-t="password">Password</span><input type="password" name="password" required autocomplete="current-password"></label>
+    <button class="btn btn-gold" type="submit" data-t="sign_in">Sign in</button>
+    <p class="msg" id="loginMsg" role="alert"></p>
+    <div class="lang-switch"><button type="button" data-lang="en">EN</button><button type="button" data-lang="fr">FR</button></div>
+  </form>
+</div>
+
+<div id="app" class="app" hidden>
+  <header class="top">
+    <div class="brand"><img src="/assets/logo-emblem.svg" alt="" width="36" height="36"><div><b>EcoPark Africa</b><small data-t="login_sub">Project dashboard</small></div></div>
+    <div class="top-tools">
+      <label class="period"><span data-t="period">Period</span><select id="period"></select></label>
+      <div class="lang-switch"><button type="button" data-lang="en">EN</button><button type="button" data-lang="fr">FR</button></div>
+      <button class="btn btn-line sm" id="signOut" data-t="sign_out">Sign out</button>
+    </div>
+  </header>
+  <nav class="tabs" id="tabs"></nav>
+  <main id="view" class="view"></main>
+</div>
+
+<dialog id="modal" class="modal"><form method="dialog" id="modalForm"></form></dialog>
+<div id="toast" class="toast" role="status"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+<script src="config.js?v=1"></script>
+<script src="manage.js?v=1"></script>
+</body>
+</html>

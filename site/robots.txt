@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /manage/
 Sitemap: https://ecoparkafrica.com/sitemap.xml
