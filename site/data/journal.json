@@ -7,6 +7,24 @@
    "es": "Nuevo proyecto"
   },
   "title": {
+   "en": "Forest honey: a fourth activity",
+   "fr": "Miel de forêt : une quatrième activité",
+   "es": "Miel de bosque: una cuarta actividad"
+  },
+  "body": {
+   "en": "Beekeeping is joining our sustainable agriculture project. We plan to start with around 50 hives, spread across quiet clearings at the forest edge and built on site by local craftsmen from wood from the land.\n\nWorking with local beekeepers, the forest apiary will produce honey responsibly and help visitors discover the importance of native pollinators. Read more on our Sustainable Agriculture page.",
+   "fr": "L’apiculture rejoint notre projet d’agriculture durable. Nous prévoyons de commencer avec une cinquantaine de ruches, réparties dans des clairières calmes en lisière de forêt et fabriquées sur place par des artisans locaux avec le bois du terrain.\n\nAvec des apiculteurs locaux, le rucher forestier produira du miel de manière responsable et fera découvrir aux visiteurs l’importance des pollinisateurs locaux. Plus d’informations sur notre page Agriculture durable.",
+   "es": "La apicultura se suma a nuestro proyecto de agricultura sostenible. Queremos empezar con unas 50 colmenas, repartidas en claros tranquilos en el borde del bosque y fabricadas en el lugar por artesanos locales con madera del terreno.\n\nJunto con apicultores locales, el apiario forestal producirá miel de forma responsable y dará a conocer a los visitantes la importancia de los polinizadores autóctonos. Más información en nuestra página Agricultura sostenible."
+  }
+ },
+ {
+  "date": "2026-12-18",
+  "category": {
+   "en": "New project",
+   "fr": "Nouveau projet",
+   "es": "Nuevo proyecto"
+  },
+  "title": {
    "en": "Aquaponics: from fish to food",
    "fr": "Aquaponie : des poissons aux plantes",
    "es": "Acuaponía: de los peces a las plantas"
