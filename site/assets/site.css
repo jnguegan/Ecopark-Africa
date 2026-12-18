@@ -394,3 +394,4 @@ dialog.profile::backdrop{background:rgba(10,32,22,.7)}
 .bigfig{margin:0}.bigfig a{display:block;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(16,59,40,.16);cursor:zoom-in}.bigfig img{display:block;width:100%;height:auto}.bigfig figcaption{margin-top:14px;font-size:14px;color:var(--muted,#6b6b5f);text-align:center}
 .fig-text{max-width:780px;margin:64px auto 0}
 .tile:last-child:nth-child(odd){grid-column:span 12}
+.menu .team-login{border-color:rgba(197,160,89,.55);color:var(--ivory)}.menu .team-login:hover{border-color:var(--gold);color:var(--gold)}

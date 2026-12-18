@@ -397,6 +397,7 @@ def header(lang, key, ui):
             f'<div><a class="btn btn-gold" href="{url(lang, "register-interest")}">{E(ui["register"])}{art.icon("arrow")}</a></div>'
             f'<div><h4>{E(ui["language"])}</h4><nav class="langs">{langs(lang, key, ui)}</nav></div>'
             f'<div><h4>{E(ui["brand_sub"])}</h4><p><a href="{FOUNDATION}" target="_blank" rel="noopener">www.tsolepoufoundation.org</a></p></div>'
+            f'<div><a class="btn btn-line team-login" href="/manage/" rel="nofollow">{E({"en": "Team login", "fr": "Espace équipe", "es": "Acceso equipo"}[lang])}{art.icon("arrow")}</a></div>'
             f'</div></div></div>')
 
 
