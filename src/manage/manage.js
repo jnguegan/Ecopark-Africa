@@ -422,7 +422,7 @@ function alertsList() {
       else if (dd <= a.harvest_warning_days) A.push(["ok", fill(t("a_harvest"), {b: b.code, t: tk.id, d: fdate(due)})]);
     }
   });
-  stockLevels().forEach(i => { if (i.min_level && i.stock < i.min_level) A.push(["warn", fill(t("a_stock"), {i: i.name, q: fmt(i.stock, 1), u: i.unit || ""})]); });
+  stockLevels().forEach(i => { if (i.min_level && i.stock < i.min_level && S.data.inventory_moves.some(m => m.item_id === i.id)) A.push(["warn", fill(t("a_stock"), {i: i.name, q: fmt(i.stock, 1), u: i.unit || ""})]); });
   S.data.tasks.filter(x => x.status !== "done" && x.due_on && x.due_on < now).forEach(x => A.push(["warn", fill(t("a_task"), {x: x.title, d: fdate(x.due_on)})]));
   const occ = S.data.hives.filter(h => !["empty", "absconded"].includes(h.status));
   const stale = occ.filter(h => { const last = S.data.hive_inspections.filter(i => i.hive_id === h.id).map(i => i.date).sort().pop(); return !last || daysBetween(last, now) > a.hive_inspection_days; });
