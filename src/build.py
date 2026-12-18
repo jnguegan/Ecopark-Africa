@@ -397,7 +397,7 @@ def header(lang, key, ui):
             f'<div><a class="btn btn-gold" href="{url(lang, "register-interest")}">{E(ui["register"])}{art.icon("arrow")}</a></div>'
             f'<div><h4>{E(ui["language"])}</h4><nav class="langs">{langs(lang, key, ui)}</nav></div>'
             f'<div><h4>{E(ui["brand_sub"])}</h4><p><a href="{FOUNDATION}" target="_blank" rel="noopener">www.tsolepoufoundation.org</a></p></div>'
-            f'<div><a class="btn btn-line team-login" href="/manage/" rel="nofollow">{E({"en": "Team login", "fr": "Espace équipe", "es": "Acceso equipo"}[lang])}{art.icon("arrow")}</a></div>'
+            f'<div><a class="btn btn-line team-login" href="/manage/" rel="nofollow">{E({"en": "Admin login", "fr": "Connexion admin", "es": "Acceso admin"}[lang])}{art.icon("arrow")}</a></div>'
             f'</div></div></div>')
 
 
@@ -425,7 +425,7 @@ def footer(lang, key, ui):
             f'{E(ui["footer_proj_site"])}: <a href="{url(lang, "home")}">www.ecoparkafrica.com</a></p></div>'
             f'<div class="ftr-bot"><span>© {date.today().year} EcoPark Africa · {E(ui["brand_sub"])}</span>'
             f'<span class="motto">{E(ui["motto"])}</span>'
-            f'<nav><a href="{url(lang, "legal")}">{E(ui["nav"]["legal"])}</a><a href="{url(lang, "privacy")}">{E(ui["nav"]["privacy"])}</a><a href="/manage/" rel="nofollow">{E({"en": "Team login", "fr": "Espace équipe", "es": "Acceso equipo"}[lang])}</a>'
+            f'<nav><a href="{url(lang, "legal")}">{E(ui["nav"]["legal"])}</a><a href="{url(lang, "privacy")}">{E(ui["nav"]["privacy"])}</a><a href="/manage/" rel="nofollow">{E({"en": "Admin login", "fr": "Connexion admin", "es": "Acceso admin"}[lang])}</a>'
             f'<a href="{url(lang, "contact")}">{E(ui["nav"]["contact"])}</a></nav></div></div></footer>')
 
 
