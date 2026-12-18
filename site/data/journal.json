@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-18",
+  "category": {
+   "en": "New project",
+   "fr": "Nouveau projet",
+   "es": "Nuevo proyecto"
+  },
+  "title": {
+   "en": "Aquaponics: from fish to food",
+   "fr": "Aquaponie : des poissons aux plantes",
+   "es": "Acuaponía: de los peces a las plantas"
+  },
+  "body": {
+   "en": "We are adding a small aquaponics pilot to our planned catfish farm. Treated, nutrient-rich water from the fish tanks would be used to grow vegetables and herbs such as lettuce, basil and amaranth, while the remaining water irrigates our cacao and fruit trees.\n\nWe will start with a 40 m² pilot and expand only if it works. Read more on our new Sustainable Agriculture page.",
+   "fr": "Nous ajoutons un petit pilote d’aquaponie à notre future ferme de silures. L’eau traitée et riche en nutriments des bassins servirait à cultiver des légumes et des herbes comme la laitue, le basilic et l’amarante, tandis que l’eau restante irriguera nos cacaoyers et nos arbres fruitiers.\n\nNous commencerons par un pilote de 40 m² et ne l’agrandirons que s’il fonctionne. Découvrez-le sur notre nouvelle page Agriculture durable.",
+   "es": "Estamos añadiendo un pequeño piloto de acuaponía a nuestra futura granja de siluros. El agua tratada y rica en nutrientes de los estanques serviría para cultivar hortalizas y hierbas como lechuga, albahaca y amaranto, mientras el agua restante riega nuestro cacao y nuestros frutales.\n\nEmpezaremos con un piloto de 40 m² y solo lo ampliaremos si funciona. Más información en nuestra nueva página Agricultura sostenible."
+  }
+ },
+ {
   "date": "2026-12-17",
   "category": {
    "en": "New project",
@@ -12,9 +30,9 @@
    "es": "Presentamos nuestro proyecto piscícola"
   },
   "body": {
-   "en": "We are planning a small catfish farm on part of the EcoPark Africa land that has not been farmed for several years: eight lined tanks under a light roof, water from a solar-powered borehole, and drain water used to irrigate cacao and new fruit trees.\n\nThe project will produce fresh fish for local markets and create jobs nearby. You can see the site plan on our new Fish Farm Project page.",
-   "fr": "Nous prévoyons une petite ferme de silures sur une partie du terrain d’EcoPark Africa qui n’est plus cultivée depuis plusieurs années : huit bassins bâchés sous une toiture légère, une eau fournie par un forage solaire, et des eaux de vidange pour irriguer les cacaoyers et de nouveaux arbres fruitiers.\n\nLe projet produira du poisson frais pour les marchés locaux et créera des emplois sur place. Le plan du site est présenté sur notre nouvelle page Projet piscicole.",
-   "es": "Estamos planificando una pequeña granja de siluros en una parte del terreno de EcoPark Africa que lleva varios años sin cultivarse: ocho estanques revestidos bajo un techo ligero, agua de un pozo con energía solar y agua de drenaje para regar el cacao y nuevos frutales.\n\nEl proyecto producirá pescado fresco para los mercados locales y creará empleo en la zona. Puede ver el plano en nuestra nueva página Proyecto piscícola."
+   "en": "We are planning a small catfish farm on part of the EcoPark Africa land that has not been farmed for several years: eight lined tanks under a light roof, water from a solar-powered borehole, and drain water used to irrigate cacao and new fruit trees.\n\nThe project will produce fresh fish for local markets and create jobs nearby. You can see the site plan on our Sustainable Agriculture page.",
+   "fr": "Nous prévoyons une petite ferme de silures sur une partie du terrain d’EcoPark Africa qui n’est plus cultivée depuis plusieurs années : huit bassins bâchés sous une toiture légère, une eau fournie par un forage solaire, et des eaux de vidange pour irriguer les cacaoyers et de nouveaux arbres fruitiers.\n\nLe projet produira du poisson frais pour les marchés locaux et créera des emplois sur place. Le plan du site est présenté sur notre page Agriculture durable.",
+   "es": "Estamos planificando una pequeña granja de siluros en una parte del terreno de EcoPark Africa que lleva varios años sin cultivarse: ocho estanques revestidos bajo un techo ligero, agua de un pozo con energía solar y agua de drenaje para regar el cacao y nuevos frutales.\n\nEl proyecto producirá pescado fresco para los mercados locales y creará empleo en la zona. Puede ver el plano en nuestra página Agricultura sostenible."
   }
  },
  {

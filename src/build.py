@@ -29,12 +29,12 @@ SLUGS = {
     "home": "", "about": "about", "wellness": "wellness-retreat", "stay": "stay", "experiences": "experiences",
     "medicinal-plants": "medicinal-plants", "conservation": "conservation",
     "research-education": "research-education", "central-africa": "discover-central-africa",
-    "gallery": "gallery", "foundation": "our-foundation", "partnerships": "partnerships", "fish-farm": "fish-farm",
+    "gallery": "gallery", "foundation": "our-foundation", "partnerships": "partnerships", "agriculture": "sustainable-agriculture",
     "contact": "contact", "journal": "development-journal", "register-interest": "register-interest",
     "legal": "legal-notice", "privacy": "privacy", "thank-you": "thank-you",
 }
 MENU = ["home", "about", "wellness", "stay", "experiences", "medicinal-plants", "conservation",
-        "research-education", "central-africa", "gallery", "foundation", "fish-farm", "partnerships", "journal", "contact"]
+        "research-education", "central-africa", "gallery", "foundation", "agriculture", "partnerships", "journal", "contact"]
 QUICK = ["wellness", "stay", "experiences", "foundation"]
 NOINDEX = {"thank-you"}
 
@@ -168,7 +168,7 @@ def r_split(lang, s, ui, ctx):
     if s.get("logo"):
         media = f'<div class="split-logo"><img src="/assets/tsolepou-foundation-logo.png" alt="Tsolepou Foundation" width="720" height="193" loading="lazy"></div>'
     else:
-        media = slot(s.get("img"), s.get("alt", ""), s.get("ico"), ui["concept"] if s.get("concept") else None)
+        media = slot(s.get("img"), s.get("alt", ""), s.get("ico"), ui[s["badge"]] if s.get("badge") else (ui["concept"] if s.get("concept") else None))
     eb = f'<span class="eyebrow">{E(s["eyebrow"])}</span>' if s.get("eyebrow") else ""
     anchor = f' id="{s["id"]}"' if s.get("id") else ""
     return (f'<section class="{sec_class(s)}"{anchor}><div class="wrap"><div class="split{" rev" if s.get("rev") else ""}">'
@@ -351,7 +351,8 @@ def r_timeline(lang, s, ui, ctx):
 def r_figure(lang, s, ui, ctx):
     src = photo(f'{s["img"]}-{lang}') or photo(f'{s["img"]}-fr')
     cap = f'<figcaption>{E(s["caption"])}</figcaption>' if s.get("caption") else ""
-    return (f'<section class="{sec_class(s)}"><div class="wrap">{head(s)}<figure class="bigfig rv">'
+    anchor = f' id="{s["id"]}"' if s.get("id") else ""
+    return (f'<section class="{sec_class(s)}"{anchor}><div class="wrap">{head(s)}<figure class="bigfig rv">'
             f'<a href="{src}" target="_blank" rel="noopener"><img src="{src}" alt="{E(s.get("alt", ""))}" decoding="async"></a>'
             f'{cap}</figure>{fig_text(lang, s)}</div></section>')
 
@@ -401,7 +402,7 @@ def header(lang, key, ui):
 
 def footer(lang, key, ui):
     col1 = ["about", "wellness", "stay", "experiences", "medicinal-plants", "conservation", "research-education"]
-    col2 = ["central-africa", "gallery", "journal", "foundation", "fish-farm", "partnerships", "contact"]
+    col2 = ["central-africa", "gallery", "journal", "foundation", "agriculture", "partnerships", "contact"]
     li = lambda ks: "".join(f'<li><a href="{url(lang, k)}">{E(ui["nav"][k])}</a></li>' for k in ks)
     social = ""
     if SOCIAL:
@@ -560,7 +561,7 @@ def main():
     write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
           'xmlns:xhtml="http://www.w3.org/1999/xhtml">' + "".join(urls) + "</urlset>\n")
     write("/robots.txt", f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n")
-    write("/_redirects", "/forest-retreat/*  /stay/  301\n/fr/forest-retreat/*  /fr/stay/  301\n/es/forest-retreat/*  /es/stay/  301\n/fr/*  /fr/404.html  404\n/es/*  /es/404.html  404\n")
+    write("/_redirects", "/forest-retreat/*  /stay/  301\n/fr/forest-retreat/*  /fr/stay/  301\n/es/forest-retreat/*  /es/stay/  301\n/fish-farm/*  /sustainable-agriculture/  301\n/fr/fish-farm/*  /fr/sustainable-agriculture/  301\n/es/fish-farm/*  /es/sustainable-agriculture/  301\n/fr/*  /fr/404.html  404\n/es/*  /es/404.html  404\n")
     print(f"built {len(sitemap)} indexable pages in {len(LANGS)} languages")
 
 
