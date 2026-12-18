@@ -143,6 +143,7 @@ const OPT = {
   source_type: {own_funds: ["Own funds", "Fonds propres"], partner: ["Partner investment", "Apport d’un partenaire"], donation: ["Donation", "Don"], grant: ["Grant", "Subvention"],
                 loan: ["Loan", "Prêt"], sales_reinvested: ["Sales reinvested", "Ventes réinvesties"], other: ["Other", "Autre"]},
   fstatus: {received: ["Received", "Reçu"], promised: ["Promised", "Promis"]},
+  ownership: {foundation: ["Foundation land", "Terrain de la fondation"], neighbouring: ["Neighbouring land", "Terrain voisin"]},
   title_status: {in_progress: ["In progress", "En cours"], registered: ["Registered title", "Titre foncier obtenu"], pending_documents: ["Documents pending", "Documents en attente"], disputed: ["Disputed", "Litige"]},
   sale_activity: {fish: ["Fish", "Poisson"], aquaponics: ["Vegetables & herbs", "Légumes & herbes"], agroforestry: ["Fruit & cacao", "Fruits & cacao"], honey: ["Honey", "Miel"], tourism: ["Tourism & wellness", "Tourisme & bien-être"], other: ["Other", "Autre"]},
   payment_status: {paid: ["Paid", "Payé"], pending: ["Pending", "En attente"], partial: ["Partly paid", "Partiel"]},
@@ -167,7 +168,7 @@ const F = {
   code: ["Code", "Code"], tank_id: ["Tank", "Bassin"], stocked_on: ["Stocked on", "Mis en charge le"], quantity: ["Quantity", "Quantité"], avg_weight_g: ["Avg. weight (g)", "Poids moyen (g)"],
   source: ["Source / supplier", "Provenance"], batch_id: ["Batch", "Lot"], deaths: ["Deaths", "Morts"], feed_kg: ["Feed (kg)", "Aliment (kg)"], temp_c: ["Water temp. (°C)", "Temp. eau (°C)"],
   ph: ["pH", "pH"], oxygen_mgl: ["Oxygen (mg/L)", "Oxygène (mg/L)"], water_level_cm: ["Water level (cm)", "Niveau d’eau (cm)"], from_tank: ["From tank", "Du bassin"], to_tank: ["To tank", "Vers le bassin"],
-  sample_size: ["Fish weighed", "Poissons pesés"], fish_count: ["Number of fish", "Nombre de poissons"], kg: ["Weight (kg)", "Poids (kg)"],
+  ownership: ["Ownership", "Propriété"], sample_size: ["Fish weighed", "Poissons pesés"], fish_count: ["Number of fish", "Nombre de poissons"], kg: ["Weight (kg)", "Poids (kg)"],
   system: ["System", "Système"], area_m2: ["Area (m²)", "Surface (m²)"], bed_id: ["Bed", "Bac"], crop: ["Crop", "Culture"],
   ammonia_mgl: ["Ammonia (mg/L)", "Ammoniac (mg/L)"], nitrite_mgl: ["Nitrite (mg/L)", "Nitrite (mg/L)"], nitrate_mgl: ["Nitrate (mg/L)", "Nitrate (mg/L)"],
   species: ["Species", "Espèce"], surviving: ["Surviving", "Vivants"], hive_id: ["Hive", "Ruche"], installed_on: ["Installed on", "Installée le"], brood_ok: ["Brood healthy", "Couvain sain"],
@@ -185,7 +186,7 @@ const DEF = {
     ["description", "text"], ["supplier", "text"], ["amount", "money", {req: 1}], ["original_amount", "num", {hide: 1}], ["currency", "sel", {o: "currency", hide: 1}],
     ["paid", "bool", {def: true}], ["receipt_ref", "text", {hide: 1}]]},
   budgets: {order: "year", fields: [["year", "int", {req: 1}], ["area", "sel", {o: "area", req: 1}], ["amount", "money", {req: 1}], ["notes", "text"]]},
-  land_plots: {order: "purchased_on", fields: [["name", "text", {req: 1}], ["purchased_on", "date"], ["area_ha", "num"], ["price", "money"], ["fees", "money"], ["seller", "text"],
+  land_plots: {order: "name", asc: 1, fields: [["name", "text", {req: 1}], ["ownership", "sel", {o: "ownership", req: 1, def: "foundation"}], ["purchased_on", "date"], ["area_ha", "num"], ["price", "money"], ["fees", "money"], ["seller", "text"],
     ["title_status", "sel", {o: "title_status", def: "in_progress"}], ["location", "text"], ["notes", "area"]]},
   batches: {order: "stocked_on", fields: [["code", "text", {req: 1}], ["tank_id", "tank", {req: 1}], ["stocked_on", "date", {req: 1}], ["quantity", "int", {req: 1}],
     ["avg_weight_g", "num"], ["source", "text"], ["status", "sel", {o: "batch_status", def: "active"}], ["notes", "area"]]},
@@ -399,7 +400,7 @@ function finance() {
   const spent = sum(exp, "amount"), invest = sum(exp.filter(e => e.kind === "investment"), "amount"), running = spent - invest;
   const revenue = sum(sal, "total");
   // land purchases recorded only in land_plots (not duplicated in expenses) are added to spending
-  const landOnly = (S.data.land_plots || []).filter(p => inPeriod(p.purchased_on) || S.period === "all");
+  const landOnly = (S.data.land_plots || []).filter(p => (p.ownership || "foundation") === "foundation").filter(p => inPeriod(p.purchased_on) || S.period === "all");
   const landExp = exp.some(e => e.category === "land_purchase") ? 0 : sum(landOnly, p => (p.price || 0) + (p.fees || 0));
   return {received, promised, spent: spent + landExp, invest: invest + landExp, running, revenue, result: revenue - running, balance: received + revenue - spent - landExp, landExp};
 }
@@ -500,9 +501,9 @@ V.finance = () => {
     tabs + tableCard(cur) + (cur === "budgets" ? budgetCard() : "");
 };
 V.land = () => {
-  const p = S.data.land_plots;
+  const p = S.data.land_plots.filter(x => (x.ownership || "foundation") === "foundation"), nb = S.data.land_plots.filter(x => x.ownership === "neighbouring");
   return head(t("land_title"), t("land_sub")) +
-    `<div class="kpis">${kpi(t("land_plots"), fmt(p.length))}${kpi(t("k_land_area"), fmt(sum(p, "area_ha"), 2) + " ha")}${kpi(t("k_land_cost"), money(sum(p, x => (x.price || 0) + (x.fees || 0))), "FCFA")}</div>` +
+    `<div class="kpis">${kpi(ol("ownership", "foundation"), fmt(sum(p, "area_ha"), 2) + " ha", fmt(p.length) + " " + t("land_plots").toLowerCase(), "dark")}${kpi(t("k_land_cost"), money(sum(p, x => (x.price || 0) + (x.fees || 0))), "FCFA")}${nb.length ? kpi(ol("ownership", "neighbouring"), fmt(sum(nb, "area_ha"), 2) + " ha", S.lang === "fr" ? "Hors totaux de la fondation" : "Not in the foundation's totals") : ""}</div>` +
     tableCard("land_plots") +
     `<p class="notice">${S.lang === "fr" ? "Le coût des parcelles est compté dans les dépenses du projet. Si vous enregistrez aussi l’achat dans « Dépenses » (catégorie Achat de terrain), il n’est compté qu’une fois." : "Plot costs are counted in project spending. If you also record the purchase under Spending (category Land purchase), it is only counted once."}</p>`;
 };
